@@ -87,7 +87,7 @@ const signTex = canvasTex(2048, 300, (c, w, h) => {
   c.strokeStyle = 'rgba(255,255,255,.9)'; c.lineWidth = 10; c.strokeRect(22, 22, w - 44, h - 44);
   c.fillStyle = '#fff'; c.beginPath(); c.arc(150, h / 2, 82, 0, Math.PI * 2); c.fill();
   c.fillStyle = '#0a3f93'; c.font = '900 120px Overpass'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('M', 150, h / 2 + 8);
-  c.fillStyle = '#fff'; c.textAlign = 'left'; c.font = '900 150px Overpass'; c.fillText('Ioan Cristian Chelaru', 280, h / 2 + 10);
+  c.fillStyle = '#fff'; c.textAlign = 'left'; c.font = '900 150px Overpass'; c.fillText('Ioan Cristian CHELARU', 280, h / 2 + 10);
 }, { srgb: true });
 const sign = new THREE.Mesh(new THREE.BoxGeometry(9.2, 1.35, 0.12), [
   null, null, null, null, null, null].map((_, i) => i === 5 || i === 4
