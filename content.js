@@ -1,5 +1,15 @@
 import './lang.js';
 import { INTERCHANGES, TEAMS } from './descrieri.js';
+
+const docBtns = l => (l || []).map(d => `<button type="button" class="ct-go" data-doc="${d.img}" data-cap="FIRST LEGO League Masterpiece · ${d[state.lang]}">${d[state.lang]}</button>`).join('');
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-doc]'); if (!b) return;
+  const box = document.createElement('dialog'); box.className = 'lb';
+  box.innerHTML = `<figure><img src="${b.dataset.doc}" alt="${b.dataset.cap}"><figcaption><b>${b.dataset.cap}</b><span>QuantumBits</span></figcaption></figure><button class="x" aria-label="${t('Close', 'Închide')}">×</button>`;
+  box.addEventListener('click', ev => { if (ev.target === box || ev.target.closest('.x')) box.close(); });
+  box.addEventListener('close', () => box.remove());
+  document.body.appendChild(box); box.showModal();
+});
 import { PROJECTS } from './proiecte.js';
 import { iconOf, iconSrc, medalList, ABOUT, MEDALS, medalOf, medalOfIds, displayed, isPrize, AWARDS, competitions, EDITIONS, LINES, ZONE, STAGES, SOURCES, byId, singles, lineOf, zoneOfAward, isMedal, firstYear, lastYear, state, t, resTxt, fmtDate, stageName, olyName, openAward, openStop, noteHTML, pretty, stageSuffix, reduce, fixName, KINDS, pressInYear, imgFor } from './A-common.js';
 
@@ -67,7 +77,7 @@ function steps() {
   if (fll) chain(t('FIRST LEGO League 2025 · QuantumBits', 'FIRST LEGO League 2025 · QuantumBits'), fll.stops.map(s => { const a = bestOf(s.awards); return a && { ...a, stageLbl: stageName(s.stage) }; }).filter(Boolean), t('From regional to the international final.', 'De la regional până la finala internațională.'));
   const tm = document.createElement('div'); tm.className = 'ct-teams'; box.appendChild(tm);
   for (const m of TEAMS) { const ys = EDITIONS.filter(e => e.o.id === m.olympiad).map(e => e.year).sort(); if (!ys.length) continue;
-    const d = document.createElement('article'); d.className = 'ct-ser ct-tm'; d.innerHTML = `<h4>${m.name}</h4><p class="yr">${ys[0] === ys[ys.length - 1] ? ys[0] : ys[0] + '–' + ys[ys.length - 1]}</p><p>${m[state.lang]}</p>${m.link ? `<a class="ct-go" href="${m.link.href}" target="_blank" rel="noopener">${m.link[state.lang]}</a>` : ''}`; tm.appendChild(d); }
+    const d = document.createElement('article'); d.className = 'ct-ser ct-tm'; d.innerHTML = `<h4>${m.name}</h4><p class="yr">${ys[0] === ys[ys.length - 1] ? ys[0] : ys[0] + '–' + ys[ys.length - 1]}</p><p>${m[state.lang]}</p>${m.link ? `<a class="ct-go" href="${m.link.href}" target="_blank" rel="noopener">${m.link[state.lang]}</a>` : ''}${m.docs ? `<p class="ct-prlinks">${docBtns(m.docs)}</p>` : ''}`; tm.appendChild(d); }
   if (tm.children.length) { const h = document.createElement('h3'); h.className = 'ct-subh'; h.textContent = t('In a team', 'În echipă'); box.insertBefore(h, tm); }
   $('ct-rides').textContent = t('Stop by stop, ever higher.', 'Stație cu stație, tot mai sus.');
   $('ct-legend').innerHTML = '';
@@ -85,7 +95,7 @@ function projects() {
     const aw = (p.awards || []).map(id => byId[id]).filter(Boolean);
     return `<article class="ct-prcard${p.wide ? ' wide' : ''}">${p.img ? `<img src="${p.img}" alt="${p.alt[state.lang]}" loading="lazy">` : ''}
       <div><p class="yr">${p.years}</p><h3>${p.title[state.lang]}</h3>${p.logo ? `<img class="lg" src="${p.logo}" alt="">` : ''}<p>${p.text[state.lang]}</p>${p.credit ? `<p class="cr">${p.credit[state.lang]}</p>` : ''}
-      <p class="ct-prlinks">${aw.map(a => `<button type="button" class="ct-go" data-id="${a.id}">${t('Diploma', 'Diploma')}: ${pretty(a.code)} ${fmtDate(a.date)} · ${resShort(a)}</button>`).join('')}${p.link ? `<a class="ct-go" href="${p.link.href}" target="_blank" rel="noopener">${p.link[state.lang]}</a>` : ''}</p></div></article>`;
+      <p class="ct-prlinks">${aw.map(a => `<button type="button" class="ct-go" data-id="${a.id}">${t('Diploma', 'Diploma')}: ${pretty(a.code)} ${fmtDate(a.date)} · ${resShort(a)}</button>`).join('')}${docBtns(p.docs)}${p.link ? `<a class="ct-go" href="${p.link.href}" target="_blank" rel="noopener">${p.link[state.lang]}</a>` : ''}</p></div></article>`;
   }).join('');
   $('ct-pr').querySelectorAll('button[data-id]').forEach(b => b.addEventListener('click', () => openAward(b.dataset.id)));
 }

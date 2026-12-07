@@ -85,8 +85,12 @@ export const INTERCHANGES = [
     src: { label: 'Diploma IFIN-HH / ELI-NP, Săptămâna Diplomației Științifice, 27.10.2026', url: '' } },
 ];
 
+export const QB_DOCS = [
+  { img: './proiecte/fll-2024-inovatie.jpg', en: 'Best innovation · Bucharest II regional', ro: 'Cea mai bună inovație · regională București II' },
+  { img: './proiecte/fll-2024-regional1.jpg', en: 'Participation · Bucharest I regional', ro: 'Participare · regională București I' },
+];
 export const TEAMS = [
-  { name: 'QuantumBits', olympiad: 'FLL',
+  { name: 'QuantumBits', olympiad: 'FLL', docs: QB_DOCS,
     en: 'The team he competed with at FIRST LEGO League.', ro: 'Echipa cu care a concurat la FIRST LEGO League.' },
   { name: 'POLARIS Bears', olympiad: 'ONCS',
     en: 'The research project presented at the National Scientific Creativity Olympiad.', ro: 'Proiectul de cercetare prezentat la Olimpiada Națională de Creativitate Științifică.',

@@ -1,3 +1,5 @@
+import { QB_DOCS } from './descrieri.js';
+
 export const PROJECTS = [
   { id: 'polaris-bears', years: '2026', img: './proiecte/polaris.jpg', wide: true, alt: { en: 'Render of the concept: mirrors near the Sun, satellites and laser beams to Earth', ro: 'Randare a conceptului: oglinzi lângă Soare, sateliți și fascicule laser spre Pământ' },
     credit: { en: 'Image: the project site', ro: 'Imagine: site-ul proiectului' },
@@ -7,7 +9,7 @@ export const PROJECTS = [
       ro: 'Un concept de cercetare, făcut în echipă, despre energie solară colectată în spațiu: oglinzi și sateliți pe orbită, transmisie prin laser și distribuție pe Pământ prin cabluri supraconductoare. Prezentat la Olimpiada Națională de Creativitate Științifică.' },
     link: { href: 'https://polaris-bears.ro/en/', en: 'The project site', ro: 'Site-ul proiectului' },
     awards: ['2026-04-28_ONCS_Stiinte_Premiul2', '2026-05-29_ONCS_Stiinte_Premiul2'] },
-  { id: 'quantumbits', years: '2022 – 2025', img: './proiecte/qb-lego.png', wide: true, logo: './proiecte/qb-logo.jpg',
+  { id: 'quantumbits', docs: QB_DOCS, years: '2022 – 2025', img: './proiecte/qb-lego.png', wide: true, logo: './proiecte/qb-logo.jpg',
     alt: { en: 'Portrait of Ioan Cristian built from LEGO bricks', ro: 'Portretul lui Ioan Cristian din piese LEGO' },
     title: { en: 'QuantumBits, FIRST LEGO League', ro: 'QuantumBits, FIRST LEGO League' },
     text: {

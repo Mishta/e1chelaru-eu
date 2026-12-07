@@ -380,6 +380,7 @@ tl2.to(bd, { y: BOARD_Y + 10.5, z: -10, duration: 3, ease: 'power1.inOut' }, 0) 
   .to(['.c2', '.year', '.legend', '.scrim'], { opacity: 1, duration: 0.8 }, 3.6)
   .from('.c2 h2', { y: 40, duration: 1 }, 3.6)
   .to({}, { duration: 0.2 }, 9.8);
+if (!reduce) tl2.fromTo('.c2', { '--wipe': 0 }, { '--wipe': 1, duration: 2.4, ease: 'none', immediateRender: false }, 5);
 if (hs) tl2.progress(parseFloat(hs[1]));
 else ScrollTrigger.create({
   trigger: '.scrolly', endTrigger: '.ride-end', start: 'top top', end: 'bottom bottom',

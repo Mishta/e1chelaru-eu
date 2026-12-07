@@ -10,6 +10,7 @@
 .ct-veil { position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0;
   background: linear-gradient(90deg, rgba(8,10,12,.82) 0%, rgba(8,10,12,.62) 55%, rgba(8,10,12,.5) 100%); }
 
+.scrolly .c2 { -webkit-mask-image: linear-gradient(to top, transparent calc(var(--wipe, 0) * 140% - 40%), #000 calc(var(--wipe, 0) * 140%)); mask-image: linear-gradient(to top, transparent calc(var(--wipe, 0) * 140% - 40%), #000 calc(var(--wipe, 0) * 140%)); }
 .scrolly .c1, .scrolly .c2, .scrolly .year, .scrolly .legend, .scrolly .hint, .scrolly .scrim { filter: opacity(var(--ct-t, 1)); }
 .ct { position: relative; z-index: 2; color: var(--paper); padding: 4vh 0 0; }
 .ct a { color: inherit; text-underline-offset: 3px; }
