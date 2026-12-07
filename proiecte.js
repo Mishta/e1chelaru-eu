@@ -7,7 +7,20 @@ export const PROJECTS = [
       ro: 'Un concept de cercetare, făcut în echipă, despre energie solară colectată în spațiu: oglinzi și sateliți pe orbită, transmisie prin laser și distribuție pe Pământ prin cabluri supraconductoare. Prezentat la Olimpiada Națională de Creativitate Științifică.' },
     link: { href: 'https://polaris-bears.ro/en/', en: 'The project site', ro: 'Site-ul proiectului' },
     awards: ['2026-04-28_ONCS_Stiinte_Premiul2', '2026-05-29_ONCS_Stiinte_Premiul2'] },
-  { id: 'maglev-100-ev', years: '2024', img: './proiecte/maglev-100-ev.svg', alt: { en: 'Drawing: a maglev train above solar panels', ro: 'Desen: un tren maglev deasupra unor panouri solare' },
+  { id: 'quantumbits', years: '2022 – 2025', img: './proiecte/qb-lego.png', wide: true, logo: './proiecte/qb-logo.jpg',
+    alt: { en: 'Portrait of Ioan Cristian built from LEGO bricks', ro: 'Portretul lui Ioan Cristian din piese LEGO' },
+    title: { en: 'QuantumBits, FIRST LEGO League', ro: 'QuantumBits, FIRST LEGO League' },
+    text: {
+      en: 'The robotics team Ioan Cristian was a member of from 12 July 2022 to 7 September 2025. The portrait is built from LEGO bricks.',
+      ro: 'Echipa de robotică din care Ioan Cristian a făcut parte de la 12 iulie 2022 până la 7 septembrie 2025. Portretul este făcut din piese LEGO.' },
+    awards: ['2025-02-23_FLL_Robotica_ChampionAward', '2025-05-04_FLL_Robotica_Locul1-ChampionsAward'] },
+  { id: 'statia-smart', years: '2024', img: './proiecte/statia-smart.jpg', alt: { en: 'Model of the smart bus stop', ro: 'Macheta stației de autobuz inteligente' },
+    title: { en: 'Smart bus stop', ro: 'Stația de autobuz inteligentă' },
+    text: {
+      en: 'Station of the Future: a piezoelectric floor, photovoltaic panels, USB phone charging, vertical screens on both sides for ads and bus information, and a surveillance camera that reports incidents on its own.',
+      ro: 'Station of the Future: podea piezoelectrică, panouri fotovoltaice, încărcarea telefonului prin USB, ecrane verticale pe ambele părți pentru reclame și informații despre autobuz și cameră de supraveghere care raportează singură incidentele.' },
+    awards: ['2024-05-11_DaVinci_Inovatie_Premiul3'] },
+  { id: 'maglev-100-ev', years: '2024', img: './proiecte/maglev-ev.jpg', alt: { en: 'The MAGLEV 100% EV poster and model', ro: 'Panoul și macheta MAGLEV 100% EV' },
     title: { en: 'MAGLEV 100% EV', ro: 'MAGLEV 100% EV' },
     text: {
       en: 'A project on magnetic-levitation trains and a proposal for a 100% green maglev: solar energy from photovoltaic panels under the rail and in the stations. It includes a 3D model designed in Fusion 360 and 3D-printed, and a technical analysis against the 17 UN Sustainable Development Goals.',

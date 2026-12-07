@@ -259,6 +259,7 @@ dialog.lb .stopinfo .src { font-size: 14px; color: var(--ct-muted); }
 .ct-prcard.wide img { object-fit: contain; background: #070616; }
 @media (max-width: 860px) { .ct-prcard.wide img { height: auto; } }
 .ct-prcard .cr { font-size: 13px; opacity: .65; }
+.ct-prcard img.lg { width: 150px; height: auto; border-radius: 8px; margin: 0 0 12px; display: block; }
 .ct-prcard > div { padding: 24px 26px 24px; }
 .ct-prcard .yr { font: 800 15px Overpass, sans-serif; color: var(--led); margin: 0 0 6px; }
 .ct-prcard h3 { font-size: 26px; font-weight: 900; margin: 0 0 10px; letter-spacing: -.01em; }

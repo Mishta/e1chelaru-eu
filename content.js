@@ -84,7 +84,7 @@ function projects() {
   $('ct-pr').innerHTML = PROJECTS.map(p => {
     const aw = (p.awards || []).map(id => byId[id]).filter(Boolean);
     return `<article class="ct-prcard${p.wide ? ' wide' : ''}">${p.img ? `<img src="${p.img}" alt="${p.alt[state.lang]}" loading="lazy">` : ''}
-      <div><p class="yr">${p.years}</p><h3>${p.title[state.lang]}</h3><p>${p.text[state.lang]}</p>${p.credit ? `<p class="cr">${p.credit[state.lang]}</p>` : ''}
+      <div><p class="yr">${p.years}</p><h3>${p.title[state.lang]}</h3>${p.logo ? `<img class="lg" src="${p.logo}" alt="">` : ''}<p>${p.text[state.lang]}</p>${p.credit ? `<p class="cr">${p.credit[state.lang]}</p>` : ''}
       <p class="ct-prlinks">${aw.map(a => `<button type="button" class="ct-go" data-id="${a.id}">${t('Diploma', 'Diploma')}: ${pretty(a.code)} ${fmtDate(a.date)} · ${resShort(a)}</button>`).join('')}${p.link ? `<a class="ct-go" href="${p.link.href}" target="_blank" rel="noopener">${p.link[state.lang]}</a>` : ''}</p></div></article>`;
   }).join('');
   $('ct-pr').querySelectorAll('button[data-id]').forEach(b => b.addEventListener('click', () => openAward(b.dataset.id)));
