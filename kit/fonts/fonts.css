@@ -1,0 +1,6 @@
+/* Fonturi locale (Mihai, 2026-12-06): fara Google Fonts, deci fara trimiterea adresei IP a vizitatorilor.
+   Sursa: github.com/google/fonts (commit 4662aa00aa), licenta OFL (vezi OFL-*.txt in acest folder).
+   Subset: latin + latin-ext, cu Ă Â Î Ș Ț (cu virgula), ghilimele romanesti, linii. Fonturi variabile (axa wght). */
+@font-face { font-family: "Overpass"; src: url("./Overpass.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Overpass Mono"; src: url("./OverpassMono.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Doto"; src: url("./Doto.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: block; }

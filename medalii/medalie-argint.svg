@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs>
+<linearGradient id="arg_rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2F5F8"/><stop offset="0.35" stop-color="#B4BCC5"/><stop offset="0.7" stop-color="#6E7780"/><stop offset="1" stop-color="#B4BCC5"/></linearGradient>
+<linearGradient id="arg_bev" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6E7780"/><stop offset="0.5" stop-color="#B4BCC5"/><stop offset="1" stop-color="#F2F5F8"/></linearGradient>
+<radialGradient id="arg_face" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#F2F5F8"/><stop offset="0.6" stop-color="#B4BCC5"/><stop offset="1" stop-color="#6E7780"/></radialGradient>
+<linearGradient id="arg_st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2F5F8"/><stop offset="0.55" stop-color="#B4BCC5"/><stop offset="1" stop-color="#6E7780"/></linearGradient>
+<linearGradient id="arg_rb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A82"/><stop offset="0.5" stop-color="#D92E3A"/><stop offset="1" stop-color="#8E1620"/></linearGradient>
+<clipPath id="arg_cl"><circle cx="64" cy="87" r="38"/></clipPath>
+</defs>
+<path d="M22 2 L46 2 L78 66 L54 66Z" fill="url(#arg_rb)"/>
+<path d="M31 2 L37 2 L68 66 L62 66Z" fill="#FF7A82" opacity=".55"/>
+<path d="M106 2 L82 2 L50 66 L74 66Z" fill="url(#arg_rb)"/>
+<path d="M97 2 L91 2 L60 66 L66 66Z" fill="#FF7A82" opacity=".55"/>
+<path d="M106 2 L82 2 L50 66" fill="none" stroke="#8E1620" stroke-width="1" opacity=".6"/>
+<circle cx="64" cy="89" r="38" fill="#000" opacity=".35"/>
+<circle cx="64" cy="87" r="38" fill="url(#arg_rim)" stroke="#6E7780" stroke-width="1.5"/>
+<circle cx="64" cy="87" r="35" fill="none" stroke="#F2F5F8" stroke-width="2" stroke-dasharray="1.4 1.4" opacity=".6"/>
+<circle cx="64" cy="87" r="31" fill="url(#arg_bev)" stroke="#6E7780" stroke-width=".8"/>
+<circle cx="64" cy="87" r="28.5" fill="url(#arg_face)"/>
+<path d="M64,68 L68.7,80.53 L82.07,81.13 L71.61,89.47 L75.17,102.37 L64,95 L52.83,102.37 L56.39,89.47 L45.93,81.13 L59.3,80.53Z" fill="#6E7780" opacity=".55" transform="translate(.8 1.6)"/>
+<path d="M64,68 L68.7,80.53 L82.07,81.13 L71.61,89.47 L75.17,102.37 L64,95 L52.83,102.37 L56.39,89.47 L45.93,81.13 L59.3,80.53Z" fill="url(#arg_st)" stroke="#6E7780" stroke-width=".9" stroke-linejoin="round"/>
+<path d="M31.5 75 A34 34 0 0 1 56 54" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+</svg>

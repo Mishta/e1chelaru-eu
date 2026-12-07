@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ioan Cristian Chelaru</title>
+<meta name="description" content="Ioan Cristian Chelaru, elev la ICHB, București: informatică, matematică, IA și robotică, spuse ca o linie de metrou.">
+<meta name="robots" content="noimageindex">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="preload" href="./kit/fonts/Overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./kit/fonts/fonts.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./H-common.css">
+<link rel="stylesheet" href="./site.css">
+<link rel="stylesheet" href="./content.css">
+<noscript><style>.copy, .year, .legend { opacity: 1 !important; } .nav { opacity: 1; scale: 1; filter: none; }</style></noscript>
+<script type="importmap">{"imports":{"three":"./kit/vendor/three/three.module.min.js","three/addons/":"./kit/vendor/three/addons/"}}</script>
+<script src="./kit/vendor/gsap/gsap.min.js"></script>
+<script src="./kit/vendor/gsap/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#continut" data-en="Skip to content">Sari la conținut</a>
+<nav class="nav" aria-label="Meniu" data-en-label="Main">
+  <button class="logo" type="button" aria-label="Logo Ioan Line" data-en-label="Ioan Line logo">I</button>
+  <a href="#sala" data-en="Lines">Linii</a><a href="#orar" data-en="Timetable">Orar</a><a href="#plecari" data-en="Departures">Plecări</a><a href="#despre" data-en="About">Despre</a><a href="./presa.html" data-en="Press">Presă</a>
+</nav>
+<main>
+
+<div class="pass">
+<section class="hero arrive" aria-labelledby="h1">
+  <canvas id="c1" aria-hidden="true"></canvas>
+  <div class="copy">
+    <h1 id="h1" class="sr">Ioan Cristian Chelaru</h1>
+    <p class="tag"><span class="h1line"><span data-en="Doors opening.">Atenție,</span></span><span class="h1line"><span data-en="Mind the gap.">se deschid ușile.</span></span></p>
+    <p class="where" data-en="Student at ICHB, Bucharest. Informatics, maths, AI and robotics, since 2019.">Elev la ICHB, București. Informatică, matematică, IA și robotică, din 2019.</p>
+  </div>
+  <span class="hint" data-en="Click to skip the ride">Clic ca să sari peste drum</span>
+</section>
+</div>
+<canvas id="c3" class="pass-fx" aria-hidden="true"></canvas>
+<section class="scrolly" id="sala" aria-label="Panoul și harta" data-en-label="The board and the map">
+  <div class="hero">
+    <canvas id="c2" aria-hidden="true"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+    <ul id="rows" class="sr"></ul>
+    <div class="copy c1"><p data-en="His latest departures, on a board that still flips by hand.">Ultimele plecări, pe un panou care încă se întoarce mecanic.</p></div>
+    <div class="copy c2"><h2 id="yrs-h" data-en="Eight years,<br>four lines.">Opt ani,<br>patru linii.</h2><p><span data-en="Every contest since 2019, drawn as a metro map.">Fiecare concurs din 2019, desenat ca o hartă de metrou.</span> <span id="medals">23</span> <span data-en="medals, from county rounds to an Infomatrix platinum.">de medalii, de la etapele județene până la o platină la Infomatrix.</span></p></div>
+    <div class="year" aria-hidden="true">2019</div>
+    <div class="legend" aria-hidden="true"></div>
+    <span class="hint" data-en="Scroll to ride the line">Derulează ca să mergi pe linie</span>
+    <div class="ct-veil" aria-hidden="true"></div>
+  </div>
+  
+  <div class="ride-end" aria-hidden="true"></div>
+  
+  <div class="ct" id="continut">
+    <section class="ct-sec" id="corespondente" aria-labelledby="ct-h-ix">
+      <h2 id="ct-h-ix" data-en="Where a result opened a door">Unde un rezultat a deschis o ușă</h2>
+      <div class="ct-ixgrid" id="ct-ix"></div>
+    </section>
+    <section class="ct-sec" id="curse" aria-labelledby="ct-rides">
+      <h2 id="ct-rides"></h2>
+      <p class="ct-intro" data-en="One stop per year: the grade he was in, the medals of that year, the total so far and the highest level reached. Tap a result to see its diploma.">O stație pe an: clasa în care era, medaliile din acel an, totalul de până atunci și cel mai înalt nivel atins. Atinge un rezultat ca să-i vezi diploma.</p>
+      <div class="ct-legend" id="ct-legend"></div>
+      <div id="ct-list"></div>
+    </section>
+    <section class="ct-sec" id="orar" aria-labelledby="ct-h-tt">
+      <h2 id="ct-h-tt" data-en="Month by month, every contest">Lună cu lună, fiecare concurs</h2>
+      <p class="ct-intro" data-en="One mark per result, ringed in the colour of its line: a medal, a 1st/2nd/3rd prize rosette, a laurel for an honourable mention, a star for a special prize; a plain dot for participation. Dashed ring: no scan yet. Click a month to see its results.">Un semn pentru fiecare rezultat, cu inel în culoarea liniei: medalie, cocardă pentru premiul I, II sau III, ramură de laur pentru mențiune, stea pentru premiul special; un punct simplu pentru participare. Contur punctat: fără scan încă. Dă clic pe o lună ca să vezi rezultatele.</p>
+      <div class="ct-ttcard"><header><span id="ct-tth1"></span><span id="ct-tth2"></span></header><div class="ct-ttscroll"><div class="ct-grid" id="ct-grid"></div></div></div>
+      <p class="ct-note" id="ct-ttnote"></p>
+      <div class="ct-kpis" id="ct-kpis"></div>
+    </section>
+    <section class="ct-sec" id="plecari" aria-labelledby="ct-h-dep">
+      <h2 id="ct-h-dep" data-en="Single-stage contests">Concursuri cu o singură etapă</h2>
+      <div class="ct-dep" id="ct-dep"></div>
+    </section>
+    <section class="ct-sec" id="proiecte" aria-labelledby="ct-h-pr">
+      <h2 id="ct-h-pr" data-en="Projects">Proiecte</h2>
+      <div class="ct-prgrid" id="ct-pr"></div>
+    </section>
+    <section class="ct-sec ct-despre" id="despre" aria-labelledby="ct-h-ab">
+      <h2 id="ct-h-ab" data-en="My line">Linia mea</h2>
+      <div class="ct-abtext">
+        <p data-en="I grew up with metro maps and my first computers, so I came to see my path as a line. Every contest is a station, and some stations turned out to be interchanges.">Am crescut cu hărțile de metrou și cu primele calculatoare, așa că am ajuns să-mi văd drumul ca pe o linie. Fiecare concurs e o stație, iar unele stații s-au dovedit noduri de corespondență.</p>
+        <p data-en="Today I am a student at ICHB. I work in C++ and Unity, I am learning machine learning, and I compete in informatics, mathematics, astronomy and AI. My interest in transport led to MAGLEV 100% Green and to the &lt;a href=&quot;https://polaris-bears.ro/en/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;POLARIS&lt;/a&gt; research project.">Astăzi sunt elev la ICHB. Lucrez în C++ și Unity, învăț machine learning și concurez la informatică, matematică, astronomie și IA. Din pasiunea pentru transporturi au ieșit proiectul MAGLEV 100% Green și proiectul de cercetare <a href="https://polaris-bears.ro/en/" target="_blank" rel="noopener">POLARIS</a>.</p>
+        <p data-en="Thank you for riding the Ioan Cristian metro along the lines that built my past and my present, and that light my way to the future.">Vă mulțumesc că ați călătorit cu metroul Ioan Cristian pe liniile pe care mi-am construit trecutul și prezentul și care îmi luminează drumul spre viitor.</p>
+        <p class="ct-links"><a class="ct-go" href="https://www.youtube.com/channel/UCPXiy8kPCxY6VD54U0lhaDw" target="_blank" rel="noopener" data-en="ICCJOC YT on YouTube">ICCJOC YT pe YouTube</a><a class="ct-go" href="https://polaris-bears.ro/en/" target="_blank" rel="noopener" data-en="The POLARIS project">Proiectul POLARIS</a></p>
+      </div>
+    </section>
+    <footer class="ct-foot"><span>© Ioan Cristian Chelaru</span><span id="ct-srcs"></span><a href="./presa.html" data-en="Press">Presă</a><a href="./contact.html" data-en="Contact">Contact</a><a href="./confidentialitate.html" data-en="Privacy">Confidențialitate</a></footer>
+  </div>
+</section>
+</main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="platG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBFDFF"/><stop offset=".45" stop-color="#C9D7E1"/><stop offset=".58" stop-color="#F4F8FB"/><stop offset="1" stop-color="#93AABA"/></linearGradient></defs></svg>
+<div class="corner">
+  <button class="pill langb" type="button" lang="en" aria-label="Switch to English" data-en-label="Schimbă în română">EN</button>
+  <button class="pill snd" type="button" aria-pressed="true">Sunet pornit</button>
+  <div style="position:relative">
+    <button class="pill egg-btn" type="button" aria-expanded="false" aria-controls="eggp"><span data-en="Easter eggs">Easter eggs</span> <b id="eggn">0/10</b></button>
+    <div class="eggp" id="eggp" hidden><p data-en="Ten secrets are hidden on this page. Here is how to find them:">Pe pagina asta sunt ascunse zece secrete. Iată cum le găsești:</p><ol id="eggl"></ol></div>
+  </div>
+</div>
+<input id="kbd" class="sr" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Scrie pe panou" data-en-label="Write on the board">
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="tip" aria-hidden="true"></div>
+<dialog class="dip" aria-label="Diploma"><button class="x" type="button" aria-label="Închide" data-en-label="Close">×</button><div class="body"></div></dialog>
+<script type="module">
+import { LANG, applyDom, setLang } from './lang.js';
+applyDom();
+const lb = document.querySelector('.langb');
+lb.textContent = LANG === 'en' ? 'RO' : 'EN'; lb.lang = LANG === 'en' ? 'ro' : 'en';
+lb.addEventListener('click', () => setLang(LANG === 'en' ? 'ro' : 'en'));
+document.querySelector('meta[name=description]').content = LANG === 'en'
+  ? 'Ioan Cristian Chelaru, student at ICHB, Bucharest: informatics, maths, AI and robotics, told as a metro line.' : document.querySelector('meta[name=description]').content;
+import('./content.js');
+await import('./metro.js');
+import('./pass.js');   // trecerea „Ultima statie” spre sala, legata de derulare
+let hall = null;
+const loadHall = () => hall || (hall = import('./hall.js'));
+if (/[#&](s=|egg=)/.test(location.hash)) loadHall().then(() => { scrollTo(0, document.getElementById('sala').offsetTop); showNav(); });
+else if (location.hash === '#sala') loadHall();
+else if (location.hash.length > 1 && document.querySelector('#continut #' + CSS.escape(location.hash.slice(1)))) { loadHall(); Promise.resolve().then(() => showNav()); }
+const showNav = () => { if (!window.metroDone) gsap.to('.nav', { opacity: 1, scale: 1, filter: 'blur(0px)', duration: 0.4 }); };
+addEventListener('scroll', () => { loadHall(); showNav(); }, { once: true, passive: true });
+const idleHall = () => (window.requestIdleCallback || setTimeout)(loadHall, { timeout: 1500 });
+if (window.metroDone) idleHall(); else addEventListener('metro-done', idleHall, { once: true });
+</script>
+</body>
+</html>
