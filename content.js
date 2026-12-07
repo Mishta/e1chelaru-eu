@@ -17,7 +17,7 @@ const metaOf = a => { const k = lineOf(a), tm = TEAMS.find(m => a.code.startsWit
 const best = (x, y) => zoneOfAward(y) - zoneOfAward(x) || rankOf(x) - rankOf(y);   // nivel mai inalt, apoi rezultat mai bun
 const pressRow = y => { const l = pressInYear(y); if (!l.length) return '';
   return `<div class="ct-press"><p>${t('IN THE PRESS AND ON AIR', 'ÎN PRESĂ ȘI LA MICROFON')}</p><ul>${l.map(p => { const inner = `${imgFor(p) ? `<img src="${imgFor(p)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<b>${p.channel}</b><small>${KINDS[p.kind][state.lang]} · ${fmtDate(p.date)}</small>`, ttl = p.title[state.lang].replace(/"/g, '&quot;');
-    return `<li>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${inner}</a>` : `<span class="chip" title="${ttl}">${inner}</span>`}</li>`; }).join('')}</ul>${l.some(imgFor) ? `<small class="src">${t('Images from the public sources shown; other children are blurred.', 'Imagini din sursele publice indicate; ceilalți copii sunt estompați.')}</small>` : ''}</div>`; };
+    return `<li>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${inner}</a>` : `<span class="chip" title="${ttl}">${inner}</span>`}</li>`; }).join('')}</ul>${l.some(imgFor) ? `<small class="src">${t('Images from public sources, discreetly blurred to protect the other children (GDPR).', 'Imagini din surse publice, estompate discret pentru protejarea celorlalți copii (GDPR).')}</small>` : ''}</div>`; };
 function steps() {
   const box = $('ct-list'); box.innerHTML = '';
   const all = displayed(competitions).filter(a => isPrize(a.result) && /^\d{4}/.test(a.date));

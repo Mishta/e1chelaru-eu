@@ -14,3 +14,4 @@ User-agent: *
 Disallow: /thumbs/
 Disallow: /proiecte/
 Disallow: /aparitii-img/
+Disallow: /aparitii-logo/

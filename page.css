@@ -40,19 +40,20 @@ h2.pyear + .stations { margin-top: 0; }
 .stations h3 + p { margin-top: 2px; }
 .meta { margin: 0; font-size: 13px; font-weight: 700; color: var(--muted); }
 body.wide main { width: min(1100px, calc(100vw - 40px)); }
-.consent { margin-top: 24px; }
-.consent button { margin-top: 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 24px; margin-top: 30px; align-items: start; }
 .pcard { min-width: 0; }
 article.pcard + article.pcard { margin-top: 0; padding-top: 0; border-top: 0; }
 .pcard .media { height: 360px; overflow: hidden; border-radius: 16px; border: 1px solid var(--line); border-top: 4px solid var(--c); background: var(--panel); }
-.pcard .media img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
-.pcard .media.live { height: 460px; background: #fff; }
-.pcard iframe { width: 100%; height: 100%; border: 0; display: block; }
-.cover { height: 100%; display: grid; place-content: center; text-align: center; padding: 24px; background: color-mix(in srgb, var(--c) 28%, #0b0d0f); font: 900 28px/1.15 Overpass, sans-serif; }
 .pcard .meta { margin-top: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--led); }
 .pcard h2 { font-size: 19px; margin: 4px 0 0; }
 .pcard p { margin-top: 6px; }
 .pcard blockquote { margin-top: 8px; color: var(--muted); }
 .pcard .src { display: inline-block; margin-top: 10px; font-size: 14px; color: var(--muted); }
-.pcard .media img.shot { object-fit: contain; object-position: center; background: #000; }
+.pcard .media { display: flex; flex-direction: column; }
+.pcard .who { display: flex; align-items: center; gap: 10px; padding: 10px 12px; font: 800 14px/1.25 Overpass, sans-serif; }
+.pcard .avatar { width: 40px; height: 40px; flex: none; border-radius: 50%; object-fit: contain; background: #fff; }
+.pcard span.avatar { display: grid; place-items: center; background: var(--c); color: #0b0d0f; font-weight: 900; }
+.pcard .media img.shot { flex: 1; min-height: 0; width: 100%; object-fit: contain; background: #000; display: block; }
+.pcard .media.solo { justify-content: center; background: color-mix(in srgb, var(--c) 18%, #0b0d0f); }
+.pcard .solo .who { flex-direction: column; text-align: center; font-size: 22px; padding: 24px; }
+.pcard .solo .avatar { width: 120px; height: 120px; font-size: 40px; }

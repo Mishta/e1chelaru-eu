@@ -41,3 +41,8 @@ a { color: inherit; }
 
 
 html:not(.hero-go) .copy, html:not(.hero-go) .year, html:not(.hero-go) .legend { opacity: 0; }
+
+.nav a[aria-current="page"] { opacity: 1; text-decoration: underline; text-decoration-color: var(--led); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+
+
+@media (max-width: 480px) { .nav { gap: 8px; padding: 8px 10px; font-size: 12px; white-space: nowrap; flex-wrap: wrap; justify-content: center; width: max-content; max-width: calc(100vw - 12px); border-radius: 20px; } }

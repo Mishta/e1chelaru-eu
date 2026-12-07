@@ -131,3 +131,7 @@
 .sg-b button { min-height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: transparent; color: #f7f9f8; font: 800 16px Overpass, sans-serif; cursor: pointer; }
 .sg-b .sg-go { background: #f2a900; border-color: #f2a900; color: #1b1600; }
 .sg-b button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+
+@media (max-width: 1279px) { .corner { top: 64px; right: 12px; } }
+@media (max-width: 480px) { .corner { top: 90px; } }
