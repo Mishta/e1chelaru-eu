@@ -255,6 +255,10 @@ dialog.lb .stopinfo .src { font-size: 14px; color: var(--ct-muted); }
 .ct-prcard { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--ct-panel); border: 1px solid var(--ct-line); border-top: 4px solid var(--led); border-radius: 16px; overflow: hidden; }
 .ct-prcard:has(img) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
 .ct-prcard img { width: 100%; height: 100%; max-height: 360px; object-fit: cover; display: block; }
+
+.ct-prcard.wide:has(img) { grid-template-columns: minmax(0, 1fr); }
+.ct-prcard.wide img { height: auto; max-height: none; }
+.ct-prcard .cr { font-size: 13px; opacity: .65; }
 .ct-prcard > div { padding: 24px 26px 24px; }
 .ct-prcard .yr { font: 800 15px Overpass, sans-serif; color: var(--led); margin: 0 0 6px; }
 .ct-prcard h3 { font-size: 26px; font-weight: 900; margin: 0 0 10px; letter-spacing: -.01em; }

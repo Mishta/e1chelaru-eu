@@ -1,5 +1,6 @@
 export const PROJECTS = [
-  { id: 'polaris-bears', years: '2026', img: './proiecte/polaris.svg', alt: { en: 'Drawing: solar energy collected in orbit and beamed to Earth', ro: 'Desen: energie solară colectată pe orbită și trimisă spre Pământ' },
+  { id: 'polaris-bears', years: '2026', img: './proiecte/polaris.jpg', wide: true, alt: { en: 'Render of the concept: mirrors near the Sun, satellites and laser beams to Earth', ro: 'Randare a conceptului: oglinzi lângă Soare, sateliți și fascicule laser spre Pământ' },
+    credit: { en: 'Image: the project site', ro: 'Imagine: site-ul proiectului' },
     title: { en: 'POLARIS Bears', ro: 'POLARIS Bears' },
     text: {
       en: 'A team research concept on collecting solar energy in space: orbital mirrors and satellites, laser transmission and distribution on Earth through superconducting cables. Presented at the National Scientific Creativity Olympiad.',
