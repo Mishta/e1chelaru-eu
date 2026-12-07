@@ -35,6 +35,11 @@ export const ABOUT = {
   ROAI: { en: 'An AI olympiad with a national stage, run with the Nitro Association and Genesis College. Separate from ONIA; it also selects a team for the international stage of IOAI.', ro: 'Olimpiadă de IA cu etapă națională, organizată cu Asociația Nitro și Genesis College. Distinctă de ONIA; și din ea se alcătuiește un lot pentru etapa internațională a IOAI.', src: 'https://unibuc.ro/rezultate-remarcabile-pentru-romania-la-olimpiada-internationala-de-inteligenta-artificiala-de-iarna-iaio/?lang=en' },
 };
 export const NOTES = {
+  '2026-05-03_NEOAI_IA_Argint-Echivalent': {
+    en: 'Entered through ONIA. Online result card, not a diploma. 49th of 210, 288.59 points: equivalent to a silver medal.',
+    ro: 'Participare prin ONIA. Card de rezultat online, nu diplomă. Locul 49 din 210, 288,59 puncte: echivalent medalie de argint.',
+    link: { href: 'https://olimpiada-ai.ro/neoai-live', en: 'Results (ONIA)', ro: 'Rezultate (ONIA)' },
+  },
   '2024-05-11_DaVinci_Inovatie_Premiul3': {
     en: 'The same day: an autograph from Dumitru-Dorin Prunariu, the first Romanian cosmonaut.',
     ro: 'În aceeași zi: autograf de la Dumitru-Dorin Prunariu, primul cosmonaut român.',

@@ -67,7 +67,7 @@ const RES = {
   Finalist: ['Finalist', 'Finalist'], Vicecampion: ['Runner-up', 'Vicecampion'],
   Etapa1: ['Stage 1', 'Etapa 1'], Etapa2: ['Stage 2', 'Etapa a II-a'], EtapaNationala: ['National stage', 'Etapa națională'], Finala: ['Final', 'Finala'], Runda1: ['Round 1', 'Runda 1'],
   Locul5: ['5th place', 'Locul 5'], Punctaj100: ['100 points', '100 de puncte'], Absolvire: ['Course completed', 'Curs absolvit'], Certificat: ['Certificate', 'Certificat'],
-  Bursier: ['Scholarship', 'Bursier'], Premiu: ['Award', 'Premiu'],
+  Bursier: ['Scholarship', 'Bursier'], Echivalent: ['equivalent', 'echivalent'], Premiu: ['Award', 'Premiu'],
 };
 export const alsoWon = (a, lang = state.lang) => {
   const l = displayed(competitions).filter(b => b !== a && b.code === a.code && b.date.slice(0, 4) === a.date.slice(0, 4) && /^(Premiul\d|PremiuSpecial|Mentiune)/.test(b.result) && !medalOf(b.result));

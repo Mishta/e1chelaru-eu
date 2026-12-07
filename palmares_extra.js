@@ -1,5 +1,21 @@
 export const EXTRA = [
  {
+  "id": "2026-05-03_NEOAI_IA_Argint-Echivalent",
+  "thumb": "thumbs/2026-05-03_NEOAI_IA_Argint-Echivalent.jpg",
+  "section": "Concursuri",
+  "date": "2026-05-03/04",
+  "code": "NEOAI",
+  "name": "NEOAI 2026 – Northern Eurasian Olympiad in Artificial Intelligence (Russia)",
+  "org": "ONIA",
+  "disc": "IA",
+  "level": "Internationala",
+  "result": "Argint-Echivalent",
+  "cls": "8",
+  "w": 594,
+  "h": 900,
+  "note": ""
+ },
+ {
   "id": "2025-03_FLL_Robotica_Locul2",
   "thumb": null,
   "noscan": true,

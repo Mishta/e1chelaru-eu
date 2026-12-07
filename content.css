@@ -143,6 +143,7 @@ dialog.lb { margin: auto; padding: 0; max-width: min(820px, 92vw); border: 1px s
 dialog.lb::backdrop { background: rgba(5,7,9,.7); backdrop-filter: blur(6px); }
 dialog.lb figure { margin: 0; }
 dialog.lb img { display: block; width: 100%; height: auto; max-height: 70vh; object-fit: contain; background: #fff; }
+dialog.lb img[src*="_NEOAI_"]{background:#110a22} 
 dialog.lb figcaption { display: grid; gap: 4px; padding: 16px 20px 20px; }
 dialog.lb figcaption b { font-size: 21px; font-weight: 900; }
 dialog.lb .ab { display: block; margin-top: 6px; font-size: 14px; color: var(--ct-muted); max-width: 60ch; }
