@@ -77,3 +77,5 @@ export const APPEARANCES = [
 ];
 export const pressFor = id => APPEARANCES.filter(p => p.awards.includes(id));
 export const pressInYear = y => APPEARANCES.filter(p => +p.date.slice(0, 4) === y);
+const IMG = new Set(['edu-fb-2025-05', 'forbes-2021', 'ichb-acadnet-2026', 'ichb-iati-2026', 'ichb-infomatrix-2025', 'ichb-ministru-2025-02', 'ichb-onia-2026', 'mediu-2025-03', 'mediu-2025-04', 'pozitivesti-2025', 'protv-ilikeit-2026', 'republica-brio', 'rra-2022', 'rra-cafe-mai-2024', 'rra-cafe-mar-2024', 'spark-2025', 'zf-2025-05']);
+export const imgFor = p => IMG.has(p.id) ? `./aparitii-img/${p.id}.jpg` : null;

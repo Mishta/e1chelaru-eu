@@ -55,3 +55,4 @@ article.pcard + article.pcard { margin-top: 0; padding-top: 0; border-top: 0; }
 .pcard p { margin-top: 6px; }
 .pcard blockquote { margin-top: 8px; color: var(--muted); }
 .pcard .src { display: inline-block; margin-top: 10px; font-size: 14px; color: var(--muted); }
+.pcard .media img.shot { object-fit: contain; object-position: center; background: #000; }

@@ -1,8 +1,8 @@
 import { AWARDS as DOCS } from './data.js';
 import { EXTRA } from './palmares_extra.js';
 import { ABOUT, NOTES } from './descrieri.js';
-import { KINDS, pressFor, pressInYear } from './aparitii.js';
-export { ABOUT, KINDS, pressInYear };
+import { KINDS, pressFor, pressInYear, imgFor } from './aparitii.js';
+export { ABOUT, KINDS, pressInYear, imgFor };
 import { OLYMPIADS, STAGES, SOURCES, SINGLE_LINE } from './editions.js';
 
 export const AWARDS = [...DOCS, ...EXTRA].sort((a, b) => a.date.localeCompare(b.date));
@@ -110,8 +110,8 @@ export const aboutHTML = code => { const x = ABOUT[code]; return x ? `<span clas
 export const noteHTML = (id, lang = state.lang) => { const n = NOTES[id]; if (!n) return '';
   return `<span class="note">${n[lang]}${n.img ? `<img src="${n.img}" alt="${n[lang]}" loading="lazy" style="display:block;width:min(240px,100%);height:auto;margin-top:10px;border-radius:10px">` : ''}${n.link ? ` <a href="${n.link.href}" target="_blank" rel="nofollow noopener">${n.link[lang]}</a>` : ''}</span>`; };
 export const pressHTML = id => { const l = pressFor(id); if (!l.length) return '';
-  return `<div class="ap"><p>${t('ALSO FEATURED IN', 'A APĂRUT ȘI ÎN')}</p>${l.map(p => { const d = fmtDate(p.date), tx = `${p.channel}<span>${d}</span>`; const ttl = p.title[state.lang].replace(/"/g, '&quot;');
-    return p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${tx}</a>` : `<em title="${ttl}">${tx}</em>`; }).join('')}</div>`; };
+  return `<div class="ap"><p>${t('ALSO FEATURED IN', 'A APĂRUT ȘI ÎN')}</p>${l.map(p => { const d = fmtDate(p.date), tx = `${imgFor(p) ? `<img src="${imgFor(p)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<b>${p.channel}</b><span>${d}</span>`; const ttl = p.title[state.lang].replace(/"/g, '&quot;');
+    return p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${tx}</a>` : `<em title="${ttl}">${tx}</em>`; }).join('')}${l.some(imgFor) ? `<small class="src">${t('Images from the public sources shown; other children are blurred.', 'Imagini din sursele publice indicate; ceilalți copii sunt estompați.')}</small>` : ''}</div>`; };
 export function openAward(id) {
   const a = byId[id]; if (!a) return; const b = ensureBox();
   if (a.noscan) {

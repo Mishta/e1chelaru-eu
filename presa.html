@@ -16,10 +16,14 @@
 <main>
 <h1 data-en="In the press and on air">În presă și la microfon</h1>
 <p class="muted" data-en="Public sources only. Entries without a link have no public page.">Doar surse publice. Intrările fără link nu au o pagină publică.</p>
-<div class="consent">
+<div class="consent" id="fb-ask">
 <button type="button" id="fb" data-en="Show the Facebook posts">Afișează postările Facebook</button>
-<p class="muted" data-en="Facebook receives data about your visit and may set cookies, only after you press the button.">Facebook primește date despre vizita dumneavoastră și poate seta cookie-uri, numai după ce apăsați butonul.</p>
+<p class="muted" data-en="Facebook receives data about your visit and may set cookies, only after you press the button. Your choice is remembered in this browser.">Facebook primește date despre vizita dumneavoastră și poate seta cookie-uri, numai după ce apăsați butonul. Alegerea se ține minte în acest browser.</p>
 </div>
+<div class="consent" id="fb-on" hidden>
+<button type="button" id="fb-off" data-en="Hide the Facebook posts">Ascunde postările Facebook</button>
+</div>
+<p class="muted" data-en="Images come from the public sources listed; other children are blurred.">Imaginile provin din sursele publice indicate; ceilalți copii sunt estompați.</p>
 <div class="grid" id="list"></div>
 </main>
 <script type="module" src="./presa.js"></script>

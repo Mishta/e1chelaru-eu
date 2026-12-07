@@ -1,7 +1,7 @@
 import './lang.js';
 import { INTERCHANGES, TEAMS } from './descrieri.js';
 import { PROJECTS } from './proiecte.js';
-import { iconOf, iconSrc, medalList, ABOUT, MEDALS, medalOf, medalOfIds, displayed, isPrize, AWARDS, competitions, EDITIONS, LINES, ZONE, STAGES, SOURCES, byId, singles, lineOf, zoneOfAward, isMedal, firstYear, lastYear, state, t, resTxt, fmtDate, stageName, olyName, openAward, openStop, noteHTML, pretty, stageSuffix, reduce, fixName, KINDS, pressInYear } from './A-common.js';
+import { iconOf, iconSrc, medalList, ABOUT, MEDALS, medalOf, medalOfIds, displayed, isPrize, AWARDS, competitions, EDITIONS, LINES, ZONE, STAGES, SOURCES, byId, singles, lineOf, zoneOfAward, isMedal, firstYear, lastYear, state, t, resTxt, fmtDate, stageName, olyName, openAward, openStop, noteHTML, pretty, stageSuffix, reduce, fixName, KINDS, pressInYear, imgFor } from './A-common.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const $ = id => document.getElementById(id);
@@ -16,8 +16,8 @@ const resShort = a => resTxt(a.result).split(' · ')[0];
 const metaOf = a => { const k = lineOf(a), tm = TEAMS.find(m => a.code.startsWith(m.olympiad)); return `<span class="ct-meta"><i style="--c:${LINES[k] ? LINES[k].c : '#888'}" title="${LINES[k] ? LINES[k][state.lang] : ''}"></i><em>${STAGES[zoneOfAward(a) - 1][state.lang]}</em><small>${fmtDate(a.date.split('/')[0])}${tm ? ' · ' + t('team', 'echipă') + ' ' + tm.name : ''}</small></span>`; };
 const best = (x, y) => zoneOfAward(y) - zoneOfAward(x) || rankOf(x) - rankOf(y);   // nivel mai inalt, apoi rezultat mai bun
 const pressRow = y => { const l = pressInYear(y); if (!l.length) return '';
-  return `<div class="ct-press"><p>${t('IN THE PRESS AND ON AIR', 'ÎN PRESĂ ȘI LA MICROFON')}</p><ul>${l.map(p => { const inner = `<b>${p.channel}</b><small>${KINDS[p.kind][state.lang]} · ${fmtDate(p.date)}</small>`, ttl = p.title[state.lang].replace(/"/g, '&quot;');
-    return `<li>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${inner}</a>` : `<span class="chip" title="${ttl}">${inner}</span>`}</li>`; }).join('')}</ul></div>`; };
+  return `<div class="ct-press"><p>${t('IN THE PRESS AND ON AIR', 'ÎN PRESĂ ȘI LA MICROFON')}</p><ul>${l.map(p => { const inner = `${imgFor(p) ? `<img src="${imgFor(p)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<b>${p.channel}</b><small>${KINDS[p.kind][state.lang]} · ${fmtDate(p.date)}</small>`, ttl = p.title[state.lang].replace(/"/g, '&quot;');
+    return `<li>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${inner}</a>` : `<span class="chip" title="${ttl}">${inner}</span>`}</li>`; }).join('')}</ul>${l.some(imgFor) ? `<small class="src">${t('Images from the public sources shown; other children are blurred.', 'Imagini din sursele publice indicate; ceilalți copii sunt estompați.')}</small>` : ''}</div>`; };
 function steps() {
   const box = $('ct-list'); box.innerHTML = '';
   const all = displayed(competitions).filter(a => isPrize(a.result) && /^\d{4}/.test(a.date));

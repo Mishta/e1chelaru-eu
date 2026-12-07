@@ -3,19 +3,16 @@ const ENDPOINT = 'https://contact.e1chelaru.eu';
 const TURNSTILE = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
 
 const $ = (id) => document.getElementById(id);
-const form = $('form'), status = $('status'), open = $('open');
+const form = $('form'), status = $('status');
 let widget = null, token = '';
 
-open.addEventListener('click', () => {
-  open.hidden = true;
-  form.hidden = false;
+form.addEventListener('focusin', () => {
   const script = document.createElement('script');
   script.src = TURNSTILE;
   script.onload = () => { widget = window.turnstile.render('#captcha', { sitekey: SITE_KEY, callback: (t) => { token = t; }, 'expired-callback': () => { token = ''; } }); };
   script.onerror = () => { status.textContent = 'Verificarea anti-spam nu s-a încărcat. / The anti-spam check did not load.'; };
   document.head.append(script);
-  form.elements.name.focus();
-});
+}, { once: true });
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();

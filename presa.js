@@ -1,4 +1,4 @@
-import { APPEARANCES, KINDS } from './aparitii.js';
+import { APPEARANCES, KINDS, imgFor } from './aparitii.js';
 import { LANG, T, applyDom, setLang } from './lang.js';
 
 const QUOTES = {
@@ -22,7 +22,9 @@ const line = { tv: 'var(--math)', radio: 'var(--astro)', press: 'var(--info)', i
 const sorted = [...APPEARANCES].sort((a, b) => b.date.localeCompare(a.date));
 const isFB = (p) => !!p.url && p.url.startsWith(FB);
 
-const cover = (p) => p.awards.length
+const cover = (p) => imgFor(p)
+  ? `<img class="shot" src="${imgFor(p)}" alt="${T('Imagine din sursa', 'Image from the source')}" loading="lazy">`
+  : p.awards.length
   ? `<img src="./thumbs/${p.awards[0]}.jpg" alt="${T('Diploma legată de apariție', 'Diploma linked to this item')}" loading="lazy">`
   : `<div class="cover" aria-hidden="true"><span>${p.channel}</span></div>`;
 
@@ -35,8 +37,13 @@ document.getElementById('list').innerHTML = sorted.map((p) => `<article class="p
   ${p.url ? `<a class="src" href="${p.url}" target="_blank" rel="noopener">${isFB(p) ? T('Vedeți postarea pe Facebook', 'See the post on Facebook') : T('Vedeți sursa', 'See the source')}</a>` : ''}
 </article>`).join('');
 
-document.getElementById('fb').addEventListener('click', (e) => {
-  e.currentTarget.closest('.consent').hidden = true;
+const KEY = 'ioan-fb';
+const store = (v) => { try { v ? localStorage.setItem(KEY, '1') : localStorage.removeItem(KEY); } catch { /* fara stocare */ } };
+const remembered = () => { try { return localStorage.getItem(KEY) === '1'; } catch { return false; } };
+
+function showPosts() {
+  document.getElementById('fb-ask').hidden = true;
+  document.getElementById('fb-on').hidden = false;
   for (const box of document.querySelectorAll('[data-fb]')) {
     const frame = document.createElement('iframe');
     frame.src = EMBED + encodeURIComponent(box.dataset.fb);
@@ -45,4 +52,7 @@ document.getElementById('fb').addEventListener('click', (e) => {
     box.classList.add('live');
     box.replaceChildren(frame);
   }
-});
+}
+document.getElementById('fb').addEventListener('click', () => { store(true); showPosts(); });
+document.getElementById('fb-off').addEventListener('click', () => { store(false); location.reload(); });
+if (remembered()) showPosts();
