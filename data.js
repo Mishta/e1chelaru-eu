@@ -180,6 +180,21 @@ export const AWARDS = [
   "h": 900
  },
  {
+  "id": "2019-11-08_LuminaMath_Matematica_Participare-EtapaOnline",
+  "thumb": "../thumbs/2019-11-08_LuminaMath_Matematica_Participare-EtapaOnline.jpg",
+  "section": "Concursuri",
+  "date": "2019-11-08",
+  "code": "LuminaMath",
+  "name": "Concursul National de Matematica LuminaMath, editia a XXIII-a, etapa online",
+  "org": "Fundatia Lumina",
+  "disc": "Matematica",
+  "level": "Nationala",
+  "result": "Participare",
+  "cls": "2",
+  "w": 900,
+  "h": 620
+ },
+ {
   "id": "2019-11-16_LuminaMath_Matematica_Premiul2",
   "thumb": "../thumbs/2019-11-16_LuminaMath_Matematica_Premiul2.jpg",
   "section": "Concursuri",

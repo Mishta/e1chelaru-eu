@@ -35,6 +35,10 @@ export const ABOUT = {
   ROAI: { en: 'An AI olympiad with a national stage, run with the Nitro Association and Genesis College. Separate from ONIA; it also selects a team for the international stage of IOAI.', ro: 'Olimpiadă de IA cu etapă națională, organizată cu Asociația Nitro și Genesis College. Distinctă de ONIA; și din ea se alcătuiește un lot pentru etapa internațională a IOAI.', src: 'https://unibuc.ro/rezultate-remarcabile-pentru-romania-la-olimpiada-internationala-de-inteligenta-artificiala-de-iarna-iaio/?lang=en' },
 };
 export const NOTES = {
+  '2023-02-19_STEMOlympiad_Informatica_Argint': {
+    en: 'Final exam report: 100 out of 100 points, 12th of 103 participants in grade 5.',
+    ro: 'Raportul examenului final: 100 din 100 de puncte, locul 12 din 103 participanți la clasa a V-a.',
+  },
   '2026-05-03_NEOAI_IA_Argint-Echivalent': {
     en: 'Entered through ONIA. Online result card, not a diploma. 49th of 210, 288.59 points: equivalent to a silver medal.',
     ro: 'Participare prin ONIA. Card de rezultat online, nu diplomă. Locul 49 din 210, 288,59 puncte: echivalent medalie de argint.',

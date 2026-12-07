@@ -46,21 +46,6 @@ export const EXTRA = [
   "note": "Locul 3 la etapa 1, locul 5 in finala"
  },
  {
-  "id": "2021-02_UpperSchool_Matematica_Premiul1",
-  "thumb": null,
-  "noscan": true,
-  "section": "Concursuri",
-  "date": "2021-02",
-  "code": "UpperSchool",
-  "name": "Concursul Național de Matematică Upper School",
-  "org": "",
-  "disc": "Matematica",
-  "level": "Nationala",
-  "result": "Premiul1",
-  "cls": "3",
-  "note": ""
- },
- {
   "id": "2020-12_LuminaMath_Matematica_Punctaj100-Etapa2",
   "thumb": null,
   "noscan": true,
@@ -89,21 +74,6 @@ export const EXTRA = [
   "result": "Punctaj100-Etapa1",
   "cls": "3",
   "note": "100 puncte"
- },
- {
-  "id": "2021-07_Logiscool_Informatica_RPGMaker",
-  "thumb": null,
-  "noscan": true,
-  "section": "Cursuri",
-  "date": "2021-07",
-  "code": "Logiscool",
-  "name": "Curs RPG Maker - Dezvoltator al jocurilor de aventură 2D",
-  "org": "Logiscool",
-  "disc": "Informatica",
-  "level": "",
-  "result": "Absolvire",
-  "cls": "3",
-  "note": ""
  },
  {
   "id": "2021-04_Kidprenor_Proiecte_Bursier",
