@@ -15,9 +15,13 @@
 <nav class="nav" aria-label="Meniu"><a class="logo" href="./" aria-label="Ioan Line">I</a><a href="./#sala">Linii</a><a href="./#orar">Orar</a><a href="./#plecari">Plecări</a><a href="./#proiecte">Proiecte</a><a href="./#despre">Despre</a><a href="./presa.html">Presă</a><a href="./contact.html" aria-current="page">Contact</a></nav>
 <main>
 <h1>Contact</h1>
-<p>Mesajul ajunge la părintele lui Ioan. <span lang="en">Your message goes to Ioan's parent.</span></p>
+<div class="stations">
+<section style="--c:var(--info)"><h2>Cine primește <span lang="en">/ Who receives it</span></h2>
+<p>Mesajul ajunge la părintele lui Ioan. <span lang="en">Your message goes to Ioan's parent.</span></p></section>
+<section style="--c:var(--ai)"><h2>Ce păstrăm <span lang="en">/ What we keep</span></h2>
+<p class="muted">Datele trimise (nume, e-mail, mesaj) sunt folosite doar ca să vă răspundem și sunt păstrate cel mult 90 de zile. Când începeți să completați, se încarcă verificarea anti-spam Cloudflare Turnstile. <a href="./confidentialitate.html">Confidențialitate / Privacy</a></p></section>
+<section style="--c:var(--astro)"><h2>Scrieți-ne <span lang="en">/ Write to us</span></h2>
 <div class="card">
-<p class="muted">Datele trimise (nume, e-mail, mesaj) sunt folosite doar ca să vă răspundem și sunt păstrate cel mult 90 de zile. Când începeți să completați, se încarcă verificarea anti-spam Cloudflare Turnstile. <a href="./confidentialitate.html">Confidențialitate / Privacy</a></p>
 <form id="form">
   <label>Nume / Name<input name="name" maxlength="100" autocomplete="name" required></label>
   <label>E-mail<input name="email" type="email" maxlength="200" autocomplete="email" required></label>
@@ -27,8 +31,10 @@
   <button type="submit">Trimite / Send</button>
 </form>
 <p id="status" role="status"></p>
+</div></section>
 </div>
 </main>
 <script type="module" src="./contact.js"></script>
+<script type="module" src="./lines.js"></script>
 </body>
 </html>

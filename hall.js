@@ -578,7 +578,7 @@ ticks.add((t, dt) => {
   { const zk = ZOOM * zoom.v * clamp((tl2.progress() - 0.45) / 0.15, 0, 1); if (zk > 0.001) camera.position.addScaledVector(dolly.subVectors(look, camera.position).normalize(), zk); }
   camera.lookAt(look);
   if (mhint) { const re = document.querySelector('.ride-end'), over = re && re.getBoundingClientRect().bottom < innerHeight + 140; mhint.style.visibility = tl2.progress() > 0.5 && !over ? '' : 'hidden'; }
-  { copyC2.style.filter = ZOOM > 0 && zoom.v > 0.02 && tl2.progress() > 0.45 ? `opacity(${(1 - 0.75 * zoom.v).toFixed(2)})` : ''; }
+  { copyC2.style.filter = ZOOM > 0 && zoom.v > 0.02 && tl2.progress() > 0.45 ? `opacity(calc(var(--ct-t, 1) * ${(1 - 0.75 * zoom.v).toFixed(2)}))` : ''; }   // --ct-t: titlul se stinge de tot cand urca textul, si cu harta marita
   const xHead = X0 + prog.p * (XE - X0), xDraw = small && tl2.progress() > 0.45 ? XE : xHead;   // telefon: liniile apar complete cand ajungi la harta; derularea doar muta camera
   for (const kk of order) {
     const L = lines[kk], f = clamp((xDraw - xb[kk]) / (xEnd(kk) - xb[kk]), 0, 1);

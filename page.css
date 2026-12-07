@@ -85,3 +85,15 @@ article.zst + article.zst { margin-top: 0; padding-top: 0; border-top: 0; }
   .zst .src { display: block; margin-top: 4px; }
 }
 @media (prefers-reduced-motion: reduce) { .zst { opacity: 1; transform: none; transition: none; } }
+
+
+.lines { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.lines svg { position: absolute; left: 0; top: 0; height: 100%; width: auto; aspect-ratio: 5200 / 900; }
+.stations { position: relative; }
+.stations section { z-index: 0; }
+.strain { position: absolute; left: 0; top: 0; width: 24px; height: 40px; border-radius: 12px 12px 5px 5px; background: var(--tile); border-bottom: 6px solid var(--led); z-index: 1; }
+.strain::before { content: ""; position: absolute; left: 5px; right: 5px; top: 8px; height: 11px; border-radius: 3px; background: var(--graphite); }
+.stations h2 span { color: var(--muted); font-weight: 700; }
+.stations .card { margin-top: 12px; }
+.zst, .card { background: rgba(16, 19, 22, .9); }
+
