@@ -1,5 +1,5 @@
 import './lang.js';
-import { INTERCHANGES, TEAMS } from './echipe.js';
+import { INTERCHANGES, TEAMS, teamOf } from './echipe.js';
 
 const docBtns = l => (l || []).map(d => `<button type="button" class="ct-go" data-doc="${d.img}" data-cap="FIRST LEGO League Masterpiece · ${d[state.lang]}">${d[state.lang]}</button>`).join('');
 document.addEventListener('click', e => {
@@ -23,7 +23,7 @@ const classTxt = n => n <= 0 ? t('preparatory', 'pregătitoare') : t(`grade ${n}
 const ICON_RANK = ['medalie-platina', 'medalie-aur', 'medalie-argint', 'medalie-bronz', 'premiul-1', 'premiul-2', 'premiul-3', 'premiu-special', 'mentiune'];
 const rankOf = a => { const i = ICON_RANK.indexOf(iconOf(a.result)); return i < 0 ? 99 : i; };
 const resShort = a => resTxt(a.result).split(' · ')[0];
-const metaOf = a => { const k = lineOf(a), tm = TEAMS.find(m => a.code.startsWith(m.olympiad)); return `<span class="ct-meta"><i style="--c:${LINES[k] ? LINES[k].c : '#888'}" title="${LINES[k] ? LINES[k][state.lang] : ''}"></i><em>${STAGES[zoneOfAward(a) - 1][state.lang]}</em><small>${fmtDate(a.date.split('/')[0])}${tm ? ' · ' + t('team', 'echipă') + ' ' + tm.name : ''}</small></span>`; };
+const metaOf = a => { const k = lineOf(a), tm = teamOf(a); return `<span class="ct-meta"><i style="--c:${LINES[k] ? LINES[k].c : '#888'}" title="${LINES[k] ? LINES[k][state.lang] : ''}"></i><em>${STAGES[zoneOfAward(a) - 1][state.lang]}</em><small>${fmtDate(a.date.split('/')[0])}${tm ? ' · ' + t('team', 'echipă') + ' ' + tm.label : ''}</small></span>`; };
 const best = (x, y) => (y.rk || 0) - (x.rk || 0) || (x.ro ?? 999) - (y.ro ?? 999) || rankOf(x) - rankOf(y) || y.date.localeCompare(x.date);
 const pressRow = y => { const l = pressInYear(y); if (!l.length) return '';
   return `<div class="ct-press"><p>${t('IN THE PRESS AND ON AIR', 'ÎN PRESĂ ȘI LA MICROFON')}</p><ul>${l.map(p => { const inner = `${imgFor(p) ? `<img src="${imgFor(p)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<b>${p.channel}</b><small>${KINDS[p.kind][state.lang]} · ${fmtDate(p.date)}</small>`, ttl = p.title[state.lang].replace(/"/g, '&quot;');
@@ -43,12 +43,12 @@ function steps() {
     const cl = [...new Set(ra.map(a => classNo(a.date)))].sort((p, q) => p - q), c0 = cl[0], c1 = cl[cl.length - 1];
     const clTxt = c0 === c1 ? classTxt(c0) : t(`grades ${c0}–${c1}`, `clasele ${ROMAN[c0]}–${ROMAN[c1]}`);
     const isMed = a => (iconOf(a.result) || '').startsWith('medalie');
-    const isTeam = a => TEAMS.some(m => a.code.startsWith(m.olympiad));
+    const isTeam = a => !!teamOf(a);
     const shown = top.filter(isMed);
     for (const a of top) { if (isMed(a) || isTeam(a) || !iconOf(a.result) || shown.some(x => x.code === a.code)) continue; shown.push(a); if (shown.length >= top.filter(isMed).length + 2) break; }
     for (const a of top) if (isTeam(a) && !isMed(a) && iconOf(a.result) && !shown.some(x => x.code === a.code && x.level === a.level)) shown.push(a);
     shown.sort(best);
-    const teams = TEAMS.filter(m => EDITIONS.some(e => e.o.id === m.olympiad && e.year === y));
+    const teams = TEAMS.filter(m => competitions.some(a => +a.date.slice(0, 4) === y && teamOf(a)?.team === m));
     const fresh = Object.keys(LINES).filter(k => k !== 'astron' && ra.some(a => lineOf(a) === k) && !seen.has(k)); fresh.forEach(k => seen.add(k));
     if (ra.some(a => lineOf(a) === 'astron')) seen.add('astron');
     const li = document.createElement('li'); li.className = 'ct-step'; li.dataset.cum = cum; li.style.setProperty('--lv', lv);
@@ -79,8 +79,15 @@ function steps() {
   const fll = EDITIONS.find(e => e.o.id === 'FLL' && e.year === 2025);
   if (fll) chain(t('FIRST LEGO League 2025 · QuantumBits', 'FIRST LEGO League 2025 · QuantumBits'), fll.stops.map(s => { const a = bestOf(s.awards); return a && { ...a, stageLbl: stageName(s.stage) }; }).filter(Boolean), t('From the regional round to the International Open in Greece.', 'De la etapa regională până la Open-ul internațional din Grecia.'));
   const tm = document.createElement('div'); tm.className = 'ct-teams'; box.appendChild(tm);
-  for (const m of TEAMS) { const ys = EDITIONS.filter(e => e.o.id === m.olympiad).map(e => e.year).sort(); if (!ys.length) continue;
-    const d = document.createElement('article'); d.className = 'ct-ser ct-tm'; d.innerHTML = `<h4>${m.name}</h4><p class="yr">${ys[0] === ys[ys.length - 1] ? ys[0] : ys[0] + '–' + ys[ys.length - 1]}</p><p>${m[state.lang]}</p>${m.link ? `<a class="ct-go" href="${m.link.href}" target="_blank" rel="noopener">${m.link[state.lang]}</a>` : ''}${m.docs ? `<p class="ct-prlinks">${docBtns(m.docs)}</p>` : ''}`; tm.appendChild(d); }
+  const row = a => `<li><button type="button" data-id="${a.id}">${iconOf(a.result) ? `<img src="${iconSrc(iconOf(a.result))}" width="36" height="36" alt="">` : '<i class="pt"></i>'}<span><b>${resTxt(a.result)}</b>${a.level === 'Regionala' ? t('Regional', 'Regională') : STAGES[zoneOfAward(a) - 1][state.lang]} · ${fmtDate(a.date)}</span></button></li>`;
+  for (const m of TEAMS) {
+    const parts = m.projects.map(p => ({ p, list: competitions.filter(a => p.has(a) && isPrize(a.result)).sort((x, y) => x.date.localeCompare(y.date) || best(x, y)) })).filter(x => x.list.length);
+    if (!parts.length) continue;
+    const d = document.createElement('article'); d.className = 'ct-ser ct-tm';
+    d.innerHTML = `<h4>${m.name}</h4><p class="yr">${m.years}</p><p>${m[state.lang]}</p>${parts.map(({ p, list }) => `<h5>${p.title[state.lang]}</h5><p>${p[state.lang]}</p><ol>${list.map(row).join('')}</ol>`).join('')}${m.link ? `<a class="ct-go" href="${m.link.href}" target="_blank" rel="noopener">${m.link[state.lang]}</a>` : ''}${m.docs ? `<p class="ct-prlinks">${docBtns(m.docs)}</p>` : ''}`;
+    d.querySelectorAll('button[data-id]').forEach(bt => bt.addEventListener('click', () => openAward(bt.dataset.id)));
+    tm.appendChild(d);
+  }
   if (tm.children.length) { const h = document.createElement('h3'); h.className = 'ct-subh'; h.textContent = t('In a team', 'În echipă'); box.insertBefore(h, tm); }
   $('ct-rides').textContent = t('Stop by stop, ever higher.', 'Stație cu stație, tot mai sus.');
   $('ct-legend').innerHTML = '';
@@ -167,9 +174,9 @@ function board() {
   const edOf = nm => { let m = nm.match(/\s*\((ed\.[^)]*)\)/i); if (m) return { nm: nm.replace(m[0], ''), ed: m[1].replace(/;\s*/g, ' · ') };
     m = nm.match(/,?\s*edi[țt]ia\s+([^,(]+?(?:\s*\(\d{4}\))?)(?=,|$)/i); if (m) return { nm: nm.replace(m[0], ''), ed: t('ed. ', 'ediția ') + m[1].trim() }; return { nm, ed: '' }; };
   const rows = displayed(singles).slice().reverse().map(a => {
-    const k = lineOf(a), L = LINES[k], ic = iconOf(a.result), tm = TEAMS.find(m => a.code.startsWith(m.olympiad)), e = edOf(fixName(a.name || ''));
+    const k = lineOf(a), L = LINES[k], ic = iconOf(a.result), tm = teamOf(a), e = edOf(fixName(a.name || ''));
     const cn = a.cls ? +a.cls : classNo(a.date), lbl = (x, v) => `<span><em>${x}</em> ${v}</span>`;
-    return `<li><button type="button" data-id="${a.id}" style="--c:${L.c}"><span class="d">${fmtDate(a.date)}</span><i title="${L[state.lang]}"></i><span class="n"><b>${pretty(a.code)}${stageSuffix(a)}</b>${e.nm && e.nm !== a.code ? `<em>${e.nm}</em>` : ''}${e.ed ? `<small class="ed">${e.ed}</small>` : ''}</span><span class="r">${ic ? `<img src="${iconSrc(ic)}" width="40" height="40" alt="">` : '<i class="nop"></i>'}<span><b>${resTxt(a.result).split(' · ')[0]}</b><em>${STAGES[zoneOfAward(a) - 1][state.lang]}</em></span></span><span class="z">${a.org ? lbl(t('Organiser', 'Organizator'), fixName(a.org)) : ''}${cn >= 0 ? lbl(t('Class', 'Clasa'), classTxt(cn).replace(/^clasa /, '')) : ''}${tm ? lbl(t('Team', 'Echipa'), tm.name) : ''}${a.noscan ? lbl(t('Diploma', 'Diploma'), t('no scan yet', 'fără scan')) : ''}</span></button></li>`; });
+    return `<li><button type="button" data-id="${a.id}" style="--c:${L.c}"><span class="d">${fmtDate(a.date)}</span><i title="${L[state.lang]}"></i><span class="n"><b>${pretty(a.code)}${stageSuffix(a)}</b>${e.nm && e.nm !== a.code ? `<em>${e.nm}</em>` : ''}${e.ed ? `<small class="ed">${e.ed}</small>` : ''}</span><span class="r">${ic ? `<img src="${iconSrc(ic)}" width="40" height="40" alt="">` : '<i class="nop"></i>'}<span><b>${resTxt(a.result).split(' · ')[0]}</b><em>${STAGES[zoneOfAward(a) - 1][state.lang]}</em></span></span><span class="z">${a.org ? lbl(t('Organiser', 'Organizator'), fixName(a.org)) : ''}${cn >= 0 ? lbl(t('Class', 'Clasa'), classTxt(cn).replace(/^clasa /, '')) : ''}${tm ? lbl(t('Team', 'Echipa'), tm.label) : ''}${a.noscan ? lbl(t('Diploma', 'Diploma'), t('no scan yet', 'fără scan')) : ''}</span></button></li>`; });
   $('ct-dep').innerHTML = `<div class="ct-dephead" aria-hidden="true"><span>${t('Date', 'Data')}</span><span></span><span>${t('Contest', 'Concurs')}</span><span>${t('Result', 'Rezultat')}</span><span class="z">${t('Details', 'Detalii')}</span></div><ul>${rows.join('')}</ul>`;
   let lg = document.getElementById('ct-deplg'); if (!lg) { lg = document.createElement('div'); lg.id = 'ct-deplg'; lg.className = 'ct-deplg'; $('ct-dep').before(lg); }
   lg.innerHTML = Object.keys(LINES).map(k => `<span style="--c:${LINES[k].c}"><i></i>${LINES[k][state.lang]}</span>`).join('');

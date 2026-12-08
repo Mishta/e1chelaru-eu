@@ -205,8 +205,11 @@ dialog.lb .stopinfo .src { font-size: 14px; color: var(--ct-muted); }
 
 .ct-team { margin: 10px 0 0; font-size: 14px; color: var(--ct-muted); } .ct-team b { color: #f2f5f7; }
 .ct-subh { margin: 36px 0 0; font-size: 22px; font-weight: 900; letter-spacing: -.01em; }
-.ct-teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 12px; max-width: 1000px; }
+.ct-teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 12px; max-width: 1000px; align-items: start; }
 .ct-tm .yr { font: 800 15px Overpass, sans-serif; color: var(--led); margin: 0 0 6px; } .ct-tm .ct-go { display: inline-block; margin-top: 10px; }
+.ct-tm h5 { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--ct-line); font-size: 15px; font-weight: 800; color: #f2f5f7; }
+.ct-tm h5 + p { margin: 4px 0 8px; }
+.ct-ser .ct-prlinks button.ct-go { width: auto; min-height: 0; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); color: var(--paper) !important; font-size: 14px; font-weight: 700; }
 .ct-ser .pt { width: 12px; height: 12px; border-radius: 50%; background: var(--gold); margin: 0 12px; flex: none; }
 
 
