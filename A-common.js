@@ -41,7 +41,7 @@ export const medalOf = r => { const p = String(r).split('-'); return p.includes(
 export const medalOfIds = ids => { const order = ['plat', 'gold', 'silver', 'bronze']; const ms = (ids || []).map(id => byId[id] && medalOf(byId[id].result)).filter(Boolean); return order.find(m => ms.includes(m)) || null; };
 export const iconOf = r => { const s = String(r), p = s.split('-');
   return p.includes('Platina') ? 'medalie-platina' : p.includes('Aur') ? 'medalie-aur' : p.includes('Argint') ? 'medalie-argint' : p.includes('Bronz') ? 'medalie-bronz'
-    : /^Premiul([123])/.test(s) ? 'premiul-' + s.match(/^Premiul([123])/)[1] : /^Mentiune/.test(s) ? 'mentiune' : /^PremiuSpecial/.test(s) ? 'premiu-special' : null; };
+    : /^(Premiul|Locul)[123](?![0-9])/.test(s) ? 'premiul-' + s.match(/[123]/)[0] : /^Mentiune/.test(s) ? 'mentiune' : /^(PremiuSpecial|Champions?Award)/.test(s) ? 'premiu-special' : null; };
 export const iconSrc = f => 'medalii/' + f + '.svg';
 export const isMedal = r => /(^|-)(Aur|Argint|Bronz|Platina|Locul1)(-|$)/.test(r);
 

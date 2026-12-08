@@ -43,8 +43,10 @@ function steps() {
     const cl = [...new Set(ra.map(a => classNo(a.date)))].sort((p, q) => p - q), c0 = cl[0], c1 = cl[cl.length - 1];
     const clTxt = c0 === c1 ? classTxt(c0) : t(`grades ${c0}–${c1}`, `clasele ${ROMAN[c0]}–${ROMAN[c1]}`);
     const isMed = a => (iconOf(a.result) || '').startsWith('medalie');
+    const isTeam = a => TEAMS.some(m => a.code.startsWith(m.olympiad));
     const shown = top.filter(isMed);
-    for (const a of top) { if (isMed(a) || !iconOf(a.result) || shown.some(x => x.code === a.code)) continue; shown.push(a); if (shown.length >= top.filter(isMed).length + 2) break; }
+    for (const a of top) { if (isMed(a) || isTeam(a) || !iconOf(a.result) || shown.some(x => x.code === a.code)) continue; shown.push(a); if (shown.length >= top.filter(isMed).length + 2) break; }
+    for (const a of top) if (isTeam(a) && !isMed(a) && iconOf(a.result) && !shown.some(x => x.code === a.code && x.level === a.level)) shown.push(a);
     shown.sort(best);
     const teams = TEAMS.filter(m => EDITIONS.some(e => e.o.id === m.olympiad && e.year === y));
     const fresh = Object.keys(LINES).filter(k => k !== 'astron' && ra.some(a => lineOf(a) === k) && !seen.has(k)); fresh.forEach(k => seen.add(k));

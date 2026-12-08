@@ -142,11 +142,8 @@
 
 dialog.lb { margin: auto; padding: 0; max-width: min(820px, 92vw); border: 1px solid rgba(255,255,255,.16); border-radius: 18px; overflow: hidden; background: #15191c; color: var(--paper); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
 dialog.lb::backdrop { background: rgba(5,7,9,.7); backdrop-filter: blur(6px); }
-
-dialog.lb[open] { display: flex; flex-direction: column; max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); }
-dialog.lb > :not(.x) { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.3) transparent; }
 dialog.lb figure { margin: 0; }
-dialog.lb img { display: block; width: 100%; height: auto; max-height: 60vh;object-fit: contain; background: #fff; }
+dialog.lb img { display: block; width: 100%; height: auto; max-height: 70vh; object-fit: contain; background: #fff; }
 dialog.lb img[src*="_NEOAI_"]{background:#110a22} 
 dialog.lb figcaption { display: grid; gap: 4px; padding: 16px 20px 20px; }
 dialog.lb figcaption b { font-size: 21px; font-weight: 900; }
