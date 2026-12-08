@@ -1,49 +1,17 @@
 export const EXTRA = [
  {
-  "id": "2026-05-03_NEOAI_IA_Argint-Echivalent",
-  "thumb": "thumbs/2026-05-03_NEOAI_IA_Argint-Echivalent.jpg",
-  "section": "Concursuri",
-  "date": "2026-05-03/04",
-  "code": "NEOAI",
-  "name": "NEOAI 2026 – Northern Eurasian Olympiad in Artificial Intelligence (Russia)",
-  "org": "ONIA",
-  "disc": "IA",
-  "level": "Internationala",
-  "result": "Argint-Echivalent",
-  "cls": "8",
-  "w": 594,
-  "h": 900,
-  "note": ""
- },
- {
-  "id": "2025-03_FLL_Robotica_Locul2",
+  "id": "2020-11_LuminaMath_Matematica_Punctaj100-Etapa1",
   "thumb": null,
   "noscan": true,
   "section": "Concursuri",
-  "date": "2025-03",
-  "code": "FLL",
-  "name": "FIRST LEGO League Challenge - etapa nationala (vicecampion)",
-  "org": "FIRST LEGO League Romania",
-  "disc": "Robotica",
-  "level": "Nationala",
-  "result": "Locul2",
-  "cls": "7",
-  "note": "Echipa"
- },
- {
-  "id": "2022-04_SteluteleMatematicii_Matematica_Locul5-Finala",
-  "thumb": null,
-  "noscan": true,
-  "section": "Concursuri",
-  "date": "2022-04",
-  "code": "SteluteleMatematicii",
-  "name": "Steluțele Matematicii - concurs de admitere cls. a V-a, matematică de performanță",
-  "org": "ICHB",
+  "date": "2020-11",
+  "code": "LuminaMath",
+  "name": "LuminaMath ediția XXIV - etapa 1",
+  "org": "Lumina",
   "disc": "Matematica",
-  "level": "Locala",
-  "result": "Locul5-Finala",
-  "cls": "4",
-  "note": "Locul 3 la etapa 1, locul 5 in finala"
+  "level": "Nationala",
+  "result": "Punctaj100-Etapa1",
+  "cls": "3"
  },
  {
   "id": "2020-12_LuminaMath_Matematica_Punctaj100-Etapa2",
@@ -57,23 +25,7 @@ export const EXTRA = [
   "disc": "Matematica",
   "level": "Nationala",
   "result": "Punctaj100-Etapa2",
-  "cls": "3",
-  "note": "100 puncte"
- },
- {
-  "id": "2020-11_LuminaMath_Matematica_Punctaj100-Etapa1",
-  "thumb": null,
-  "noscan": true,
-  "section": "Concursuri",
-  "date": "2020-11",
-  "code": "LuminaMath",
-  "name": "LuminaMath ediția XXIV - etapa 1",
-  "org": "Lumina",
-  "disc": "Matematica",
-  "level": "Nationala",
-  "result": "Punctaj100-Etapa1",
-  "cls": "3",
-  "note": "100 puncte"
+  "cls": "3"
  },
  {
   "id": "2021-04_Kidprenor_Proiecte_Bursier",
@@ -87,8 +39,21 @@ export const EXTRA = [
   "disc": "Proiecte",
   "level": "",
   "result": "Bursier",
-  "cls": "3",
-  "note": ""
+  "cls": "3"
+ },
+ {
+  "id": "2022-04_SteluteleMatematicii_Matematica_Locul5-Finala",
+  "thumb": null,
+  "noscan": true,
+  "section": "Concursuri",
+  "date": "2022-04",
+  "code": "SteluteleMatematicii",
+  "name": "Steluțele Matematicii - concurs de admitere cls. a V-a, matematică de performanță",
+  "org": "ICHB",
+  "disc": "Matematica",
+  "level": "Locala",
+  "result": "Locul5-Finala",
+  "cls": "4"
  },
  {
   "id": "2024-02_FLL_Robotica_Premiul1",
@@ -102,7 +67,20 @@ export const EXTRA = [
   "disc": "Robotica",
   "level": "Regionala",
   "result": "Premiul1",
-  "cls": "6",
-  "note": "Echipa"
+  "cls": "6"
+ },
+ {
+  "id": "2025-03_FLL_Robotica_Locul2",
+  "thumb": null,
+  "noscan": true,
+  "section": "Concursuri",
+  "date": "2025-03",
+  "code": "FLL",
+  "name": "FIRST LEGO League Challenge - etapa nationala (vicecampion)",
+  "org": "FIRST LEGO League Romania",
+  "disc": "Robotica",
+  "level": "Nationala",
+  "result": "Locul2",
+  "cls": "7"
  }
 ];

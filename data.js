@@ -15,36 +15,6 @@ export const AWARDS = [
   "h": 900
  },
  {
-  "id": "2018-07_HamdanSmartUniversity_Stiinte_Certificat",
-  "thumb": "../thumbs/2018-07_HamdanSmartUniversity_Stiinte_Certificat.jpg",
-  "section": "Cursuri",
-  "date": "2018-07",
-  "code": "HamdanSmartUniversity",
-  "name": "Bachelor in Applied Science (KidZania)",
-  "org": "Hamdan Bin Mohammed Smart University",
-  "disc": "Stiinte",
-  "level": "",
-  "result": "Certificat",
-  "cls": "0",
-  "w": 675,
-  "h": 900
- },
- {
-  "id": "2018-07-05_SquokAcademy_Stiinte_Certificat",
-  "thumb": "../thumbs/2018-07-05_SquokAcademy_Stiinte_Certificat.jpg",
-  "section": "Cursuri",
-  "date": "2018-07-05",
-  "code": "SquokAcademy",
-  "name": "Captain for a day",
-  "org": "Squok Academy",
-  "disc": "Stiinte",
-  "level": "",
-  "result": "Certificat",
-  "cls": "0",
-  "w": 675,
-  "h": 900
- },
- {
   "id": "2019_Comper_Matematica_Premiul1",
   "thumb": "../thumbs/2019_Comper_Matematica_Premiul1.jpg",
   "section": "Concursuri",
@@ -488,7 +458,7 @@ export const AWARDS = [
   "name": "Concursul Interjudetean de Matematica \"Cristian S. Calude\" (ed. XXII)",
   "org": "Colegiul National \"Vasile Alecsandri\" Galati",
   "disc": "Matematica",
-  "level": "Nationala",
+  "level": "Interjudeteana",
   "result": "Mentiune",
   "cls": "5",
   "w": 900,
@@ -923,7 +893,7 @@ export const AWARDS = [
   "name": "Concursul Interjudetean de Matematica \"Cristian S. Calude\" (ed. XXIII)",
   "org": "Colegiul National \"Vasile Alecsandri\" Galati",
   "disc": "Matematica",
-  "level": "Nationala",
+  "level": "Interjudeteana",
   "result": "Mentiune",
   "cls": "6",
   "w": 900,
@@ -958,21 +928,6 @@ export const AWARDS = [
   "cls": "6",
   "w": 900,
   "h": 567
- },
- {
-  "id": "2024-04-20_ONAA_Astronomie_Premiul2",
-  "thumb": "../thumbs/2024-04-20_ONAA_Astronomie_Premiul2.jpg",
-  "section": "Concursuri",
-  "date": "2024-04-20",
-  "code": "ONAA",
-  "name": "Olimpiada de Astronomie si Astrofizica, etapa judeteana (Juniori 1)",
-  "org": "ISMB / Ministerul Educatiei",
-  "disc": "Astronomie",
-  "level": "Judeteana",
-  "result": "Premiul2",
-  "cls": "6",
-  "w": 900,
-  "h": 637
  },
  {
   "id": "2024-05-11_DaVinci_Autograf_DumitruPrunariu",
@@ -1065,8 +1020,8 @@ export const AWARDS = [
   "h": 620
  },
  {
-  "id": "2024-06-04_Infomatrix_Hackathon_Platina-Locul1",
-  "thumb": "../thumbs/2024-06-04_Infomatrix_Hackathon_Platina-Locul1.jpg",
+  "id": "2024-06-04_Infomatrix_Hackathon_Platina",
+  "thumb": "../thumbs/2024-06-04_Infomatrix_Hackathon_Platina.jpg",
   "section": "Concursuri",
   "date": "2024-06-04",
   "code": "Infomatrix",
@@ -1528,6 +1483,21 @@ export const AWARDS = [
   "cls": "8",
   "w": 900,
   "h": 614
+ },
+ {
+  "id": "2026-05-03_NEOAI_IA_Locul49",
+  "thumb": "../thumbs/2026-05-03_NEOAI_IA_Locul49.jpg",
+  "section": "Concursuri",
+  "date": "2026-05-03",
+  "code": "NEOAI",
+  "name": "NEOAI – Northern Eurasian Olympiad in Artificial Intelligence",
+  "org": "ONIA a intermediat participarea",
+  "disc": "IA",
+  "level": "Internationala",
+  "result": "Locul49",
+  "cls": "8",
+  "w": 594,
+  "h": 900
  },
  {
   "id": "2026-05-29_ONCS_Stiinte_Premiul2",

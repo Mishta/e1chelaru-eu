@@ -159,7 +159,7 @@ const sheet = (c, im, x, y, wMax, hMax, rot = -0.03) => {
 const disc = (c, x, y, r, a, b) => { const g = c.createLinearGradient(x - r, y - r, x + r, y + r); g.addColorStop(0, a); g.addColorStop(0.5, b); g.addColorStop(1, a); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fill(); };
 
 const BILL = [
-  { img: '2024-06-04_Infomatrix_Hackathon_Platina-Locul1', bg: ['#0d1b2e', '#1d3557'], k: T('Platină, peste aur.', 'Platinum, above gold.'), s: T('Infomatrix 2024, hackathon. Locul I.', 'Infomatrix 2024, hackathon. First place.'), m: ['#eef3f7', '#9fb4c4'] },
+  { img: '2024-06-04_Infomatrix_Hackathon_Platina', bg: ['#0d1b2e', '#1d3557'], k: T('Platină, peste aur.', 'Platinum, above gold.'), s: T('Infomatrix 2024, hackathon. Locul I.', 'Infomatrix 2024, hackathon. First place.'), m: ['#eef3f7', '#9fb4c4'] },
   { img: '2026-04-17_IATI_Informatica_Bronz', bg: ['#2b1608', '#5a2f12'], k: T('Bronz în Bulgaria.', 'Bronze in Bulgaria.'), s: T('IATI 2026, Bulgaria. Medalia care a deschis ICHB.', 'IATI 2026, Bulgaria. The medal that opened ICHB.'), m: ['#c07a3f', '#f0b07a'] },
   { map: true },
   { img: '2025-04-18_ONI_Informatica_Aur', bg: ['#2a2205', '#5c4a08'], k: T('Aur la națională.', 'National gold.'), s: T('Olimpiada Națională de Informatică, 2025.', 'National Informatics Olympiad, 2025.'), m: ['#e3ae1c', '#fff0a8'] },

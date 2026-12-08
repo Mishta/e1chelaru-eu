@@ -42,7 +42,7 @@ export const OLYMPIADS = [
   ]},
   { id: 'ONAA', line: 'astron', en: 'Astronomy & Astrophysics Olympiad', ro: 'Olimpiada de Astronomie și Astrofizică', editions: [
     { year: 2024, stops: [
-      { stage: 'county',   code: 'ONAA', date: '2024-04-20', place: 'București', status: 'diploma', awards: ['2024-04-20_ONAA_Astronomie_Premiul2', '2024-04-20_ONAA_Astronomie_Premiul2-CalificatNational'], src: 'cal2024' },
+      { stage: 'county',   code: 'ONAA', date: '2024-04-20', place: 'București', status: 'diploma', awards: ['2024-04-20_ONAA_Astronomie_Premiul2-CalificatNational'], src: 'cal2024' },
       { stage: 'national', code: 'ONAA', date: '2024-05-24/29', place: 'Iași', status: 'diploma', awards: ['2024-05-29_ONAA_Astronomie_Bronz', '2024-05-29_ONAA_Astronomie_Participare'], src: 'cal2024' },
     ]},
     { year: 2025, stops: [

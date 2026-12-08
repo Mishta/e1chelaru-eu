@@ -1,5 +1,5 @@
 import './lang.js';
-import { INTERCHANGES, TEAMS } from './descrieri.js';
+import { INTERCHANGES, TEAMS } from './echipe.js';
 
 const docBtns = l => (l || []).map(d => `<button type="button" class="ct-go" data-doc="${d.img}" data-cap="FIRST LEGO League Masterpiece · ${d[state.lang]}">${d[state.lang]}</button>`).join('');
 document.addEventListener('click', e => {
@@ -74,7 +74,7 @@ function steps() {
   const inf = displayed(competitions).filter(a => a.code === 'Infomatrix' && iconOf(a.result)).sort((p, q) => p.date.localeCompare(q.date));
   chain('Infomatrix', inf);
   const fll = EDITIONS.find(e => e.o.id === 'FLL' && e.year === 2025);
-  if (fll) chain(t('FIRST LEGO League 2025 · QuantumBits', 'FIRST LEGO League 2025 · QuantumBits'), fll.stops.map(s => { const a = bestOf(s.awards); return a && { ...a, stageLbl: stageName(s.stage) }; }).filter(Boolean), t('From regional to the international final.', 'De la regional până la finala internațională.'));
+  if (fll) chain(t('FIRST LEGO League 2025 · QuantumBits', 'FIRST LEGO League 2025 · QuantumBits'), fll.stops.map(s => { const a = bestOf(s.awards); return a && { ...a, stageLbl: stageName(s.stage) }; }).filter(Boolean), t('From the regional round to the International Open in Greece.', 'De la etapa regională până la Open-ul internațional din Grecia.'));
   const tm = document.createElement('div'); tm.className = 'ct-teams'; box.appendChild(tm);
   for (const m of TEAMS) { const ys = EDITIONS.filter(e => e.o.id === m.olympiad).map(e => e.year).sort(); if (!ys.length) continue;
     const d = document.createElement('article'); d.className = 'ct-ser ct-tm'; d.innerHTML = `<h4>${m.name}</h4><p class="yr">${ys[0] === ys[ys.length - 1] ? ys[0] : ys[0] + '–' + ys[ys.length - 1]}</p><p>${m[state.lang]}</p>${m.link ? `<a class="ct-go" href="${m.link.href}" target="_blank" rel="noopener">${m.link[state.lang]}</a>` : ''}${m.docs ? `<p class="ct-prlinks">${docBtns(m.docs)}</p>` : ''}`; tm.appendChild(d); }
@@ -150,10 +150,11 @@ function timetable() {
     `Punctul arată luna concursului, nu orele de pregătire din spatele lui. ${yo} rezultate au doar anul; stau în coloana „doar anul”, nu într-o lună ghicită.`);
   const prize = competitions.filter(a => isPrize(a.result));
   const med = C.filter(a => isMedalStrict(a.result));
+  const INTL_CORE = ['IATI', 'AcadNet', 'Infomatrix', 'FLL'];
   const exc = AWARDS.filter(a => a.section === 'Scoala' && a.code === 'ICHB' && a.result === 'Excelenta' && /media 10/.test(a.name));
   $('ct-kpis').innerHTML = [
     ['var(--astro)', med.length, t('medals', 'medalii') + `<span class="ct-tally">${['plat', 'gold', 'silver', 'bronze'].map(m => `<span><i class="ct-md" style="--mc:${MEDALS[m].css}"></i>${med.filter(a => medalOf(a.result) === m).length} ${MEDALS[m][state.lang].toLowerCase()}</span>`).join('')}</span>`],
-    ['var(--info)', prize.filter(a => a.level === 'Internationala').length, t('international awards', 'premii internaționale')],
+    ['var(--info)', prize.filter(a => a.level === 'Internationala' && INTL_CORE.includes(a.code)).length, t('international awards in informatics and robotics', 'premii internaționale la informatică și robotică')],
     ['var(--math)', prize.filter(a => a.level === 'Nationala').length, t('national awards', 'premii naționale')],
     ['var(--ai)', exc.length === 4 ? '10.00' : '–', t('school average, grades 5 to 8', 'media generală, clasele V–VIII')],
   ].map(([c, n, l]) => `<div class="ct-kpi" style="--c:${c}"><b>${n}</b><span>${l}</span></div>`).join('');

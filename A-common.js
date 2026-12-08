@@ -5,10 +5,10 @@ import { KINDS, pressFor, pressInYear, imgFor } from './aparitii.js';
 export { ABOUT, KINDS, pressInYear, imgFor };
 import { OLYMPIADS, STAGES, SOURCES, SINGLE_LINE } from './editions.js';
 
-export const AWARDS = [...DOCS, ...EXTRA].sort((a, b) => a.date.localeCompare(b.date));
+export const AWARDS = [...DOCS, ...EXTRA].filter(a => !a.hidden).sort((a, b) => a.date.localeCompare(b.date));
 export { OLYMPIADS, STAGES, SOURCES };
 export const displayed = list => list.filter(a => a.result !== 'Participare' || !list.some(b => b !== a && b.code === a.code && b.date.slice(0, 7) === a.date.slice(0, 7) && b.result !== 'Participare'));
-export const isPrize = r => !/^(Participare|Punctaj100|Scor\d|Absolvire|Certificat|Bursier)/.test(r);
+export const isPrize = r => !/^(Participare|Punctaj100|Scor\d|Absolvire|Certificat|Bursier|Locul[1-9][0-9])/.test(r);
 
 export const LINES = {
   info:  { c: 'var(--info)',  en: 'Informatics',         ro: 'Informatică' },
@@ -66,7 +66,7 @@ const RES = {
   CalificatNational: ['qualified for nationals', 'calificat la națională'], CalificareFinala: ['Final stage', 'Etapa finală'],
   Finalist: ['Finalist', 'Finalist'], Vicecampion: ['Runner-up', 'Vicecampion'],
   Etapa1: ['Stage 1', 'Etapa 1'], Etapa2: ['Stage 2', 'Etapa a II-a'], EtapaNationala: ['National stage', 'Etapa națională'], Finala: ['Final', 'Finala'], Runda1: ['Round 1', 'Runda 1'],
-  Locul5: ['5th place', 'Locul 5'], Punctaj100: ['100 points', '100 de puncte'], Absolvire: ['Course completed', 'Curs absolvit'], Certificat: ['Certificate', 'Certificat'],
+  Locul5: ['5th place', 'Locul 5'], Locul49: ['49th place', 'Locul 49'], Punctaj100: ['100 points', '100 de puncte'], Absolvire: ['Course completed', 'Curs absolvit'], Certificat: ['Certificate', 'Certificat'],
   Bursier: ['Scholarship', 'Bursier'], Echivalent: ['equivalent', 'echivalent'], Premiu: ['Award', 'Premiu'],
 };
 export const alsoWon = (a, lang = state.lang) => {
