@@ -11,6 +11,8 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "15din15Scuturi",
   "cls": "0",
+  "rk": 610,
+  "ro": 999,
   "w": 662,
   "h": 900
  },
@@ -26,6 +28,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul1",
   "cls": "1",
+  "rk": 200,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -41,6 +46,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul3",
   "cls": "1",
+  "rk": 200,
+  "ro": 34,
+  "form": "concurs",
   "w": 900,
   "h": 635
  },
@@ -56,6 +64,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Mentiune",
   "cls": "1",
+  "rk": 200,
+  "ro": 203,
+  "form": "concurs",
   "w": 900,
   "h": 628
  },
@@ -71,6 +82,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul2",
   "cls": "1",
+  "rk": 200,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -83,9 +97,12 @@ export const AWARDS = [
   "name": "Concursul Gazeta Matematica Junior, etapa I, an scolar 2018-2019",
   "org": "SSMR / Gazeta Matematica",
   "disc": "Matematica",
-  "level": "",
+  "level": "Nationala",
   "result": "Participare",
   "cls": "1",
+  "rk": 500,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -98,9 +115,12 @@ export const AWARDS = [
   "name": "Concursul Gazeta Matematica Junior, etapa I, an scolar 2018-2019",
   "org": "SSMR / Gazeta Matematica",
   "disc": "Matematica",
-  "level": "",
+  "level": "Nationala",
   "result": "Premiul1",
   "cls": "1",
+  "rk": 500,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 645
  },
@@ -116,6 +136,8 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "13din15Scuturi",
   "cls": "1",
+  "rk": 610,
+  "ro": 999,
   "w": 653,
   "h": 900
  },
@@ -131,6 +153,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Participare-Etapa1",
   "cls": "1",
+  "rk": 610,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -143,9 +168,12 @@ export const AWARDS = [
   "name": "English Exams Competition 2019 - Our Future",
   "org": "British Council",
   "disc": "Engleza",
-  "level": "",
+  "level": "Internationala",
   "result": "Participare",
   "cls": "1",
+  "rk": 610,
+  "ro": 999,
+  "form": "concurs",
   "w": 675,
   "h": 900
  },
@@ -161,6 +189,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul2",
   "cls": "2",
+  "rk": 500,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 604
  },
@@ -176,6 +207,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Scor95-Etapa1",
   "cls": "2",
+  "rk": 610,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 644
  },
@@ -191,6 +225,8 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "14din15Scuturi",
   "cls": "2",
+  "rk": 610,
+  "ro": 999,
   "w": 652,
   "h": 900
  },
@@ -206,6 +242,8 @@ export const AWARDS = [
   "level": "",
   "result": "RobloxGameDesign",
   "cls": "2",
+  "rk": 0,
+  "ro": 999,
   "w": 667,
   "h": 900
  },
@@ -221,6 +259,8 @@ export const AWARDS = [
   "level": "",
   "result": "AndroidApp",
   "cls": "3",
+  "rk": 0,
+  "ro": 999,
   "w": 665,
   "h": 900
  },
@@ -236,6 +276,8 @@ export const AWARDS = [
   "level": "",
   "result": "EditareVideo",
   "cls": "3",
+  "rk": 0,
+  "ro": 999,
   "w": 663,
   "h": 900
  },
@@ -251,6 +293,8 @@ export const AWARDS = [
   "level": "",
   "result": "Supercititor",
   "cls": "3",
+  "rk": 0,
+  "ro": 999,
   "w": 900,
   "h": 605
  },
@@ -263,9 +307,12 @@ export const AWARDS = [
   "name": "Brio Challenge - prima Olimpiada Digitala de Matematica",
   "org": "Brio Teste Educationale",
   "disc": "Matematica",
-  "level": "",
+  "level": "Nationala",
   "result": "Locul2-Vicecampion",
   "cls": "3",
+  "rk": 500,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 630
  },
@@ -281,6 +328,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur",
   "cls": "3",
+  "rk": 620,
+  "ro": 101,
+  "form": "concurs",
   "w": 900,
   "h": 620
  },
@@ -296,6 +346,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul1",
   "cls": "3",
+  "rk": 500,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 596
  },
@@ -311,6 +364,8 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "GradB-A2",
   "cls": "3",
+  "rk": 610,
+  "ro": 999,
   "w": 643,
   "h": 900
  },
@@ -326,6 +381,8 @@ export const AWARDS = [
   "level": "",
   "result": "UnityGameDevelopment",
   "cls": "3",
+  "rk": 0,
+  "ro": 999,
   "w": 900,
   "h": 646
  },
@@ -341,6 +398,8 @@ export const AWARDS = [
   "level": "",
   "result": "JocuriAventura",
   "cls": "3",
+  "rk": 0,
+  "ro": 999,
   "w": 620,
   "h": 900
  },
@@ -356,6 +415,8 @@ export const AWARDS = [
   "level": "",
   "result": "MindstormsEV3",
   "cls": "3",
+  "rk": 0,
+  "ro": 999,
   "w": 664,
   "h": 900
  },
@@ -368,9 +429,12 @@ export const AWARDS = [
   "name": "Brio Challenge - Olimpiada Digitala de Matematica 3.0",
   "org": "Brio Teste Educationale",
   "disc": "Matematica",
-  "level": "",
+  "level": "Nationala",
   "result": "CalificareFinala",
   "cls": "4",
+  "rk": 500,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 640
  },
@@ -386,6 +450,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul2",
   "cls": "4",
+  "rk": 500,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 584
  },
@@ -401,6 +468,9 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul1-Etapa1",
   "cls": "4",
+  "rk": 0,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 617
  },
@@ -416,6 +486,9 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul1-Etapa2",
   "cls": "4",
+  "rk": 0,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 632
  },
@@ -431,6 +504,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul1-EtapaNationala",
   "cls": "4",
+  "rk": 500,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 618
  },
@@ -446,6 +522,9 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul2-Etapa1",
   "cls": "4",
+  "rk": 0,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 616
  },
@@ -461,6 +540,9 @@ export const AWARDS = [
   "level": "Interjudeteana",
   "result": "Mentiune",
   "cls": "5",
+  "rk": 300,
+  "ro": 203,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -476,6 +558,9 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul1",
   "cls": "4",
+  "rk": 0,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 633
  },
@@ -491,6 +576,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Participare",
   "cls": "4",
+  "rk": 620,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 618
  },
@@ -506,6 +594,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur",
   "cls": "4",
+  "rk": 620,
+  "ro": 101,
+  "form": "concurs",
   "w": 900,
   "h": 622
  },
@@ -521,6 +612,9 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul2",
   "cls": "4",
+  "rk": 0,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 626
  },
@@ -536,6 +630,8 @@ export const AWARDS = [
   "level": "",
   "result": "Mindstorms1",
   "cls": "4",
+  "rk": 0,
+  "ro": 999,
   "w": 646,
   "h": 900
  },
@@ -551,6 +647,8 @@ export const AWARDS = [
   "level": "",
   "result": "Mindstorms2",
   "cls": "4",
+  "rk": 0,
+  "ro": 999,
   "w": 655,
   "h": 900
  },
@@ -566,6 +664,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur",
   "cls": "5",
+  "rk": 610,
+  "ro": 101,
+  "form": "concurs",
   "w": 636,
   "h": 900
  },
@@ -581,6 +682,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur",
   "cls": "5",
+  "rk": 610,
+  "ro": 101,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -596,6 +700,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Argint",
   "cls": "5",
+  "rk": 610,
+  "ro": 102,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -611,6 +718,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul2",
   "cls": "5",
+  "rk": 500,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -626,6 +736,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur",
   "cls": "",
+  "rk": 610,
+  "ro": 101,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -641,6 +754,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Bronz",
   "cls": "5",
+  "rk": 500,
+  "ro": 103,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -656,6 +772,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Mentiune",
   "cls": "5",
+  "rk": 101,
+  "ro": 201,
+  "form": "olimpiada",
   "w": 636,
   "h": 900
  },
@@ -671,6 +790,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Argint",
   "cls": "5",
+  "rk": 610,
+  "ro": 102,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -686,6 +808,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul2",
   "cls": "5",
+  "rk": 201,
+  "ro": 24,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -701,6 +826,9 @@ export const AWARDS = [
   "level": "Regionala",
   "result": "Participare",
   "cls": "5",
+  "rk": 400,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 614
  },
@@ -716,6 +844,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "5",
+  "rk": 500,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 609
  },
@@ -731,6 +862,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Bronz",
   "cls": "5",
+  "rk": 501,
+  "ro": 103,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -746,6 +880,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "5",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 900,
   "h": 606
  },
@@ -761,6 +898,8 @@ export const AWARDS = [
   "level": "",
   "result": "Excelenta",
   "cls": "5",
+  "rk": 0,
+  "ro": 999,
   "w": 900,
   "h": 637
  },
@@ -776,6 +915,8 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul2",
   "cls": "5",
+  "rk": 0,
+  "ro": 24,
   "w": 900,
   "h": 606
  },
@@ -791,6 +932,8 @@ export const AWARDS = [
   "level": "",
   "result": "Excelenta",
   "cls": "5",
+  "rk": 0,
+  "ro": 999,
   "w": 637,
   "h": 900
  },
@@ -806,6 +949,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Argint",
   "cls": "6",
+  "rk": 610,
+  "ro": 102,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -821,6 +967,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Mentiune",
   "cls": "6",
+  "rk": 500,
+  "ro": 203,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -836,6 +985,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Participare",
   "cls": "6",
+  "rk": 100,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 612
  },
@@ -851,6 +1003,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur-Locul1",
   "cls": "",
+  "rk": 620,
+  "ro": 11,
+  "form": "concurs",
   "w": 900,
   "h": 613
  },
@@ -866,6 +1021,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Mentiune1-Locul4",
   "cls": "",
+  "rk": 500,
+  "ro": 154,
+  "form": "concurs",
   "w": 900,
   "h": 645
  },
@@ -881,6 +1039,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur-Locul2",
   "cls": "6",
+  "rk": 610,
+  "ro": 21,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -896,6 +1057,9 @@ export const AWARDS = [
   "level": "Interjudeteana",
   "result": "Mentiune",
   "cls": "6",
+  "rk": 300,
+  "ro": 203,
+  "form": "concurs",
   "w": 900,
   "h": 636
  },
@@ -911,6 +1075,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur",
   "cls": "6",
+  "rk": 620,
+  "ro": 101,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -926,6 +1093,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul2-CalificatNational",
   "cls": "6",
+  "rk": 201,
+  "ro": 24,
+  "form": "olimpiada",
   "w": 900,
   "h": 567
  },
@@ -941,6 +1111,8 @@ export const AWARDS = [
   "level": "",
   "result": "DumitruPrunariu",
   "cls": "6",
+  "rk": 0,
+  "ro": 999,
   "w": 589,
   "h": 900
  },
@@ -956,6 +1128,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul3",
   "cls": "6",
+  "rk": 500,
+  "ro": 34,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -971,6 +1146,8 @@ export const AWARDS = [
   "level": "",
   "result": "Premiul3",
   "cls": "6",
+  "rk": 0,
+  "ro": 34,
   "w": 900,
   "h": 607
  },
@@ -986,6 +1163,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Bronz",
   "cls": "6",
+  "rk": 501,
+  "ro": 103,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1001,6 +1181,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "6",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 900,
   "h": 613
  },
@@ -1016,6 +1199,8 @@ export const AWARDS = [
   "level": "",
   "result": "Diploma",
   "cls": "6",
+  "rk": 0,
+  "ro": 999,
   "w": 900,
   "h": 620
  },
@@ -1031,6 +1216,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Platina-Locul1",
   "cls": "6",
+  "rk": 620,
+  "ro": 10,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -1046,6 +1234,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Participare",
   "cls": "6",
+  "rk": 620,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 622
  },
@@ -1061,6 +1252,8 @@ export const AWARDS = [
   "level": "",
   "result": "Excelenta",
   "cls": "6",
+  "rk": 0,
+  "ro": 999,
   "w": 637,
   "h": 900
  },
@@ -1076,6 +1269,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Participare",
   "cls": "7",
+  "rk": 100,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 631
  },
@@ -1091,6 +1287,8 @@ export const AWARDS = [
   "level": "",
   "result": "DiplomaApreciere",
   "cls": "7",
+  "rk": 0,
+  "ro": 999,
   "w": 900,
   "h": 619
  },
@@ -1106,6 +1304,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Mentiune",
   "cls": "7",
+  "rk": 201,
+  "ro": 201,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1121,6 +1322,9 @@ export const AWARDS = [
   "level": "Regionala",
   "result": "ChampionAward",
   "cls": "7",
+  "rk": 400,
+  "ro": 204,
+  "form": "concurs",
   "w": 900,
   "h": 626
  },
@@ -1136,6 +1340,9 @@ export const AWARDS = [
   "level": "Regionala",
   "result": "Participare",
   "cls": "7",
+  "rk": 400,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 603
  },
@@ -1151,6 +1358,9 @@ export const AWARDS = [
   "level": "Regionala",
   "result": "RobotPerformance",
   "cls": "7",
+  "rk": 400,
+  "ro": 204,
+  "form": "concurs",
   "w": 900,
   "h": 602
  },
@@ -1166,6 +1376,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul2",
   "cls": "7",
+  "rk": 201,
+  "ro": 24,
+  "form": "olimpiada",
   "w": 900,
   "h": 620
  },
@@ -1181,6 +1394,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Aur",
   "cls": "7",
+  "rk": 501,
+  "ro": 101,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1196,6 +1412,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Mentiune",
   "cls": "7",
+  "rk": 501,
+  "ro": 201,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1211,6 +1430,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Locul1-ChampionsAward",
   "cls": "7",
+  "rk": 620,
+  "ro": 14,
+  "form": "concurs",
   "w": 900,
   "h": 628
  },
@@ -1226,6 +1448,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Locul2-AlliancesCup",
   "cls": "7",
+  "rk": 620,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -1241,6 +1466,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Locul2-RobotPerformance",
   "cls": "7",
+  "rk": 620,
+  "ro": 24,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -1256,6 +1484,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Participare",
   "cls": "7",
+  "rk": 620,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 614
  },
@@ -1271,6 +1502,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "7",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1286,6 +1520,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Argint",
   "cls": "7",
+  "rk": 620,
+  "ro": 102,
+  "form": "concurs",
   "w": 643,
   "h": 900
  },
@@ -1301,6 +1538,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Participare",
   "cls": "7",
+  "rk": 620,
+  "ro": 999,
+  "form": "concurs",
   "w": 655,
   "h": 900
  },
@@ -1316,6 +1556,8 @@ export const AWARDS = [
   "level": "",
   "result": "Excelenta",
   "cls": "7",
+  "rk": 0,
+  "ro": 999,
   "w": 637,
   "h": 900
  },
@@ -1331,6 +1573,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Bronz",
   "cls": "8",
+  "rk": 100,
+  "ro": 103,
+  "form": "concurs",
   "w": 900,
   "h": 614
  },
@@ -1346,6 +1591,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Participare",
   "cls": "8",
+  "rk": 100,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 602
  },
@@ -1361,6 +1609,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Argint-MentiuneOnoare",
   "cls": "8",
+  "rk": 501,
+  "ro": 102,
+  "form": "olimpiada",
   "w": 637,
   "h": 900
  },
@@ -1376,6 +1627,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Mentiune",
   "cls": "8",
+  "rk": 201,
+  "ro": 201,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1391,6 +1645,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Bronz",
   "cls": "8",
+  "rk": 501,
+  "ro": 103,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1406,6 +1663,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "8",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1421,6 +1681,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "8",
+  "rk": 500,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -1436,6 +1699,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Bronz",
   "cls": "8",
+  "rk": 640,
+  "ro": 103,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -1451,6 +1717,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "8",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1466,6 +1735,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "PremiuSpecial",
   "cls": "8",
+  "rk": 501,
+  "ro": 200,
+  "form": "olimpiada",
   "w": 900,
   "h": 637
  },
@@ -1481,6 +1753,9 @@ export const AWARDS = [
   "level": "Judeteana",
   "result": "Premiul2",
   "cls": "8",
+  "rk": 201,
+  "ro": 24,
+  "form": "olimpiada",
   "w": 900,
   "h": 614
  },
@@ -1496,6 +1771,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Locul49",
   "cls": "8",
+  "rk": 620,
+  "ro": 999,
+  "form": "concurs",
   "w": 594,
   "h": 900
  },
@@ -1511,6 +1789,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Premiul2",
   "cls": "8",
+  "rk": 501,
+  "ro": 24,
+  "form": "olimpiada",
   "w": 900,
   "h": 619
  },
@@ -1526,6 +1807,8 @@ export const AWARDS = [
   "level": "",
   "result": "Excelenta",
   "cls": "8",
+  "rk": 0,
+  "ro": 999,
   "w": 637,
   "h": 900
  },
@@ -1541,6 +1824,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "CalificareInternationala",
   "cls": "9",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 628,
   "h": 900
  },
@@ -1556,6 +1842,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Participare",
   "cls": "9",
+  "rk": 501,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 643,
   "h": 900
  },
@@ -1571,6 +1860,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Participare",
   "cls": "9",
+  "rk": 100,
+  "ro": 999,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -1586,6 +1878,9 @@ export const AWARDS = [
   "level": "Locala",
   "result": "Bronz",
   "cls": "9",
+  "rk": 100,
+  "ro": 103,
+  "form": "concurs",
   "w": 900,
   "h": 637
  },
@@ -1601,6 +1896,8 @@ export const AWARDS = [
   "level": "",
   "result": "CercetatorOnorific",
   "cls": "9",
+  "rk": 0,
+  "ro": 999,
   "w": 900,
   "h": 637
  },
@@ -1616,6 +1913,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Aur-Locul1",
   "cls": "9",
+  "rk": 641,
+  "ro": 11,
+  "form": "olimpiada",
   "w": 632,
   "h": 900
  },
@@ -1631,6 +1931,9 @@ export const AWARDS = [
   "level": "Internationala",
   "result": "Participare",
   "cls": "9",
+  "rk": 641,
+  "ro": 999,
+  "form": "olimpiada",
   "w": 615,
   "h": 900
  },
@@ -1646,6 +1949,9 @@ export const AWARDS = [
   "level": "Nationala",
   "result": "Bronz",
   "cls": "9",
+  "rk": 500,
+  "ro": 103,
+  "form": "concurs",
   "w": 900,
   "h": 592
  }

@@ -99,6 +99,10 @@ export const stageSuffix = (a, lang = state.lang) => {
   return k && STAGED.has(a.code) ? ', ' + k[lang === 'en' ? 0 : 1] : '';
 };
 
+const LEVEL_TXT = { Internationala: ['International', 'Internațional'], Nationala: ['National', 'Național'], Judeteana: ['County', 'Județean'], Interjudeteana: ['Inter-county', 'Interjudețean'], Regionala: ['Regional', 'Regional'], Locala: ['Local', 'Local'] };
+const FORM_TXT = { olimpiada: ['olympiad', 'olimpiadă'], concurs: ['competition', 'concurs'] };
+export const levelForm = (a, lang = state.lang) => a.section === 'Concursuri' ? [LEVEL_TXT[a.level], FORM_TXT[a.form]].filter(Boolean).map(x => x[lang === 'en' ? 0 : 1]).join(' · ') : '';
+
 let box;
 function ensureBox() {
   if (box) return box;
@@ -116,13 +120,13 @@ export function openAward(id) {
   const a = byId[id]; if (!a) return; const b = ensureBox();
   if (a.noscan) {
     b.innerHTML = `<div class="stopinfo" style="--c:var(--next)"><span class="kind">${t('Diploma not scanned yet', 'Diplomă încă nescanată')}</span>
-      <h3>${stageSuffix(a) ? pretty(a.code) + stageSuffix(a) + ' · ' : ''}${resTxt(a.result)}</h3><p>${fixName(a.name)}</p><p class="m">${fmtDate(a.date)}${a.org ? ' · ' + fixName(a.org) : ''}</p><p>${noteHTML(a.id)}</p><p>${aboutHTML(a.code)}</p>
+      <h3>${stageSuffix(a) ? pretty(a.code) + stageSuffix(a) + ' · ' : ''}${resTxt(a.result)}</h3><p>${fixName(a.name)}</p>${levelForm(a) ? `<p class="m">${levelForm(a)}</p>` : ''}<p class="m">${fmtDate(a.date)}${a.org ? ' · ' + fixName(a.org) : ''}</p><p>${noteHTML(a.id)}</p><p>${aboutHTML(a.code)}</p>
       <p class="src">${t('Listed on the previous site (iccjoc.me); the scan will be added.', 'Trecută pe site-ul anterior (iccjoc.me); scanarea va fi adăugată.')}</p></div>
       <button class="x" aria-label="${t('Close', 'Închide')}">×</button>`;
     b.querySelector('.x').onclick = () => b.close(); b.showModal(); return;
   }
   b.innerHTML = `<figure><img src="${a.thumb}" alt="${a.name}" width="${a.w}" height="${a.h}"><figcaption>
-    <b>${stageSuffix(a) ? pretty(a.code) + stageSuffix(a) + ' · ' : ''}${resTxt(a.result)}</b><span>${fixName(a.name)}</span><span class="m">${fmtDate(a.date)}${a.org ? ' · ' + fixName(a.org) : ''}</span>${noteHTML(a.id)}${aboutHTML(a.code)}${pressHTML(a.id)}</figcaption></figure>
+    <b>${stageSuffix(a) ? pretty(a.code) + stageSuffix(a) + ' · ' : ''}${resTxt(a.result)}</b><span>${fixName(a.name)}</span>${levelForm(a) ? `<span class="m">${levelForm(a)}</span>` : ''}<span class="m">${fmtDate(a.date)}${a.org ? ' · ' + fixName(a.org) : ''}</span>${noteHTML(a.id)}${aboutHTML(a.code)}${pressHTML(a.id)}</figcaption></figure>
     <button class="x" aria-label="${t('Close', 'Închide')}">×</button>`;
   b.querySelector('.x').onclick = () => b.close(); b.showModal();
 }

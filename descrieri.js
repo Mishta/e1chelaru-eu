@@ -1,4 +1,14 @@
 export const ABOUT = {
+ "BritishCouncil": {
+  "en": "A British Council competition for learners aged 7 to 18 across Europe, practising English for exams.",
+  "ro": "Concurs organizat de British Council pentru elevi din Europa, cu vârste între 7 și 18 ani, care exersează engleza pentru examene.",
+  "src": "https://www.britishcouncil.org/exam/our-future"
+ },
+ "Koala": {
+  "en": "An international computer-based English contest for students up to 17. EECentre runs it in Romania.",
+  "ro": "Concurs internațional de limba engleză, pe calculator, pentru elevi de până la 17 ani. În România îl organizează EECentre.",
+  "src": "https://www.eecentre.ro/concurs-koala/"
+ },
  "LuminaMath": {
   "en": "Romanian national mathematics competition run by the Lumina schools for more than 25 years. The 2021 and 2022 diplomas call it “international”; it is counted here as national.",
   "ro": "Concurs național de matematică organizat de instituțiile Lumina de peste 25 de ani. Edițiile din 2021 și 2022 sunt numite pe diplomă «internaționale»; aici sunt socotite la nivel național.",
@@ -8,6 +18,11 @@ export const ABOUT = {
   "en": "Large Romanian school competition in mathematics and Romanian, with county and national stages.",
   "ro": "Concurs școlar național de amploare, la matematică și limba română, cu etape județene și națională.",
   "src": "https://www.concursurilecomper.ro/wp-content/uploads/2025/11/REGULAMENT-GENERAL-COMPER.pdf"
+ },
+ "GazetaMatematicaJunior": {
+  "en": "The mathematics contest of the Gazeta Matematică journal, since taken over by ViitoriOlimpici.ro.",
+  "ro": "Concursul de matematică al revistei Gazeta Matematică, preluat de ViitoriOlimpici.ro.",
+  "src": null
  },
  "BrioChallenge": {
   "en": "A free online mathematics contest, called the “Digital Olympiad” by its organiser.",
@@ -38,6 +53,16 @@ export const ABOUT = {
   "en": "An online international mathematics competition run by the non-profit Organizing Center for STEM Olympiad (OCSO).",
   "ro": "Competiție internațională online de matematică, organizată de Organizing Center for STEM Olympiad (OCSO), organizație non-profit.",
   "src": "https://www.ocsolympiad.org/p/limoc.html"
+ },
+ "CristianCalude": {
+  "en": "An inter-county mathematics contest held in Galați.",
+  "ro": "Concurs interjudețean de matematică organizat la Galați.",
+  "src": "https://www.edituraparalela45.ro/wp-content/uploads/2020/11/Pages-from-Olimpiade_4-6_2020_3311-8.pdf"
+ },
+ "WeVoi": {
+  "en": "An online English public speaking competition for young people, with a national round and a global round.",
+  "ro": "Competiție online de vorbit în public în limba engleză, pentru tineri, cu o rundă națională și una globală.",
+  "src": "https://www.wevoi.org/"
  },
  "OM": {
   "en": "The Ministry of Education’s mathematics olympiad, with local, county and national stages.",
@@ -138,6 +163,16 @@ export const ABOUT = {
   "en": "The Algolympiada final: a competition in algorithmics, artificial intelligence and cybersecurity, run by the Algolymp Association in Bucharest.",
   "ro": "Finala Algolympiadei: competiție de algoritmică, inteligență artificială și securitate cibernetică, organizată de Asociația Algolymp, la București.",
   "src": "https://www.algolymp.com/ro/algolympiada"
+ },
+ "SteluteleMatematicii": {
+  "en": "An ICHB advanced mathematics contest for admission to grade 5.",
+  "ro": "Concurs de matematică de performanță organizat de ICHB pentru admiterea în clasa a V-a.",
+  "src": null
+ },
+ "NEOAI": {
+  "en": "An artificial intelligence olympiad open to participants from several countries, mainly online.",
+  "ro": "Olimpiadă de inteligență artificială deschisă participanților din mai multe țări, în principal online.",
+  "src": "https://ioai-official.org/northern-eurasian-olympiad-in-artificial-intelligence-neoai-2026/"
  }
 };
 export const NOTES = {

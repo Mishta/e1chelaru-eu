@@ -11,7 +11,10 @@ export const EXTRA = [
   "disc": "Matematica",
   "level": "Nationala",
   "result": "Punctaj100-Etapa1",
-  "cls": "3"
+  "cls": "3",
+  "rk": 500,
+  "ro": 999,
+  "form": "concurs"
  },
  {
   "id": "2020-12_LuminaMath_Matematica_Punctaj100-Etapa2",
@@ -25,7 +28,10 @@ export const EXTRA = [
   "disc": "Matematica",
   "level": "Nationala",
   "result": "Punctaj100-Etapa2",
-  "cls": "3"
+  "cls": "3",
+  "rk": 500,
+  "ro": 999,
+  "form": "concurs"
  },
  {
   "id": "2021-04_Kidprenor_Proiecte_Bursier",
@@ -39,7 +45,9 @@ export const EXTRA = [
   "disc": "Proiecte",
   "level": "",
   "result": "Bursier",
-  "cls": "3"
+  "cls": "3",
+  "rk": 0,
+  "ro": 999
  },
  {
   "id": "2022-04_SteluteleMatematicii_Matematica_Locul5-Finala",
@@ -53,7 +61,10 @@ export const EXTRA = [
   "disc": "Matematica",
   "level": "Locala",
   "result": "Locul5-Finala",
-  "cls": "4"
+  "cls": "4",
+  "rk": 100,
+  "ro": 155,
+  "form": "concurs"
  },
  {
   "id": "2024-02_FLL_Robotica_Premiul1",
@@ -67,7 +78,10 @@ export const EXTRA = [
   "disc": "Robotica",
   "level": "Regionala",
   "result": "Premiul1",
-  "cls": "6"
+  "cls": "6",
+  "rk": 400,
+  "ro": 14,
+  "form": "concurs"
  },
  {
   "id": "2025-03_FLL_Robotica_Locul2",
@@ -81,6 +95,9 @@ export const EXTRA = [
   "disc": "Robotica",
   "level": "Nationala",
   "result": "Locul2",
-  "cls": "7"
+  "cls": "7",
+  "rk": 500,
+  "ro": 24,
+  "form": "concurs"
  }
 ];

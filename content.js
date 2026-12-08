@@ -24,7 +24,7 @@ const ICON_RANK = ['medalie-platina', 'medalie-aur', 'medalie-argint', 'medalie-
 const rankOf = a => { const i = ICON_RANK.indexOf(iconOf(a.result)); return i < 0 ? 99 : i; };
 const resShort = a => resTxt(a.result).split(' · ')[0];
 const metaOf = a => { const k = lineOf(a), tm = TEAMS.find(m => a.code.startsWith(m.olympiad)); return `<span class="ct-meta"><i style="--c:${LINES[k] ? LINES[k].c : '#888'}" title="${LINES[k] ? LINES[k][state.lang] : ''}"></i><em>${STAGES[zoneOfAward(a) - 1][state.lang]}</em><small>${fmtDate(a.date.split('/')[0])}${tm ? ' · ' + t('team', 'echipă') + ' ' + tm.name : ''}</small></span>`; };
-const best = (x, y) => zoneOfAward(y) - zoneOfAward(x) || rankOf(x) - rankOf(y);   // nivel mai inalt, apoi rezultat mai bun
+const best = (x, y) => (y.rk || 0) - (x.rk || 0) || (x.ro ?? 999) - (y.ro ?? 999) || rankOf(x) - rankOf(y) || y.date.localeCompare(x.date);
 const pressRow = y => { const l = pressInYear(y); if (!l.length) return '';
   return `<div class="ct-press"><p>${t('IN THE PRESS AND ON AIR', 'ÎN PRESĂ ȘI LA MICROFON')}</p><ul>${l.map(p => { const inner = `${imgFor(p) ? `<img src="${imgFor(p)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<b>${p.channel}</b><small>${KINDS[p.kind][state.lang]} · ${fmtDate(p.date)}</small>`, ttl = p.title[state.lang].replace(/"/g, '&quot;');
     return `<li>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener" title="${ttl}">${inner}</a>` : `<span class="chip" title="${ttl}">${inner}</span>`}</li>`; }).join('')}</ul>${l.some(imgFor) ? `<small class="src">${t('Images from public sources, discreetly blurred to protect the other children (GDPR).', 'Imagini din surse publice, estompate discret pentru protejarea celorlalți copii (GDPR).')}</small>` : ''}</div>`; };
@@ -45,6 +45,7 @@ function steps() {
     const isMed = a => (iconOf(a.result) || '').startsWith('medalie');
     const shown = top.filter(isMed);
     for (const a of top) { if (isMed(a) || !iconOf(a.result) || shown.some(x => x.code === a.code)) continue; shown.push(a); if (shown.length >= top.filter(isMed).length + 2) break; }
+    shown.sort(best);
     const teams = TEAMS.filter(m => EDITIONS.some(e => e.o.id === m.olympiad && e.year === y));
     const fresh = Object.keys(LINES).filter(k => k !== 'astron' && ra.some(a => lineOf(a) === k) && !seen.has(k)); fresh.forEach(k => seen.add(k));
     if (ra.some(a => lineOf(a) === 'astron')) seen.add('astron');
